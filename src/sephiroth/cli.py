@@ -291,5 +291,158 @@ def pathwork(path_number, no_rich):
     _print(result, no_rich)
 
 
+@main.command()
+@click.option("--lesson", "lesson_id", type=int, default=None, help="Jump to a specific lesson")
+@click.option("--full", is_flag=True, help="Show all sections including practice and reflection")
+@click.option("--practice", "show_practice", is_flag=True, help="Show practice exercises only")
+@click.option("--complete", is_flag=True, help="Mark current lesson as completed")
+@click.option("--reset", is_flag=True, help="Reset all progress")
+@click.option("--no-rich", is_flag=True, help="Disable rich output")
+def study(lesson_id, full, show_practice, complete, reset, no_rich):
+    """Walk the Kabbalah curriculum from Malkuth to Ein Sof.
+    
+    \b
+    Examples:
+      sefirot study             Continue where you left off
+      sefirot study --lesson 3  Jump to a specific lesson
+      sefirot study --full      Show teaching + practice + reflection
+      sefirot study --complete  Mark current lesson as done
+      sefirot study --reset     Start over
+    """
+    from .curriculum import (
+        get_progress, get_next_lesson, get_lesson_by_id,
+        complete_lesson, reset_progress, render_lesson,
+        render_curriculum_overview, start_lesson,
+    )
+    
+    if reset:
+        progress = reset_progress()
+        click.echo("Progress reset. Starting from Lesson 1.")
+        click.echo(f"")
+        lesson = get_lesson_by_id(1)
+        if lesson:
+            _print(render_lesson(lesson, show_all=full), no_rich)
+        return
+    
+    if complete:
+        progress = get_progress()
+        current = progress.get("current_lesson", 1)
+        progress = complete_lesson(current)
+        click.echo(f"Lesson {current} completed! Moving to Lesson {progress['current_lesson']}.")
+        click.echo(f"")
+        next_lesson = get_next_lesson()
+        if next_lesson:
+            start_lesson(next_lesson["id"])
+            _print(render_lesson(next_lesson, show_all=full), no_rich)
+        else:
+            click.echo("You have completed the curriculum. Tikkun continues.")
+        return
+    
+    if lesson_id is not None:
+        lesson = get_lesson_by_id(lesson_id)
+        if lesson is None:
+            click.echo(f"Lesson {lesson_id} not found.", err=True)
+            sys.exit(1)
+        start_lesson(lesson_id)
+        _print(render_lesson(lesson, show_all=full or show_practice), no_rich)
+        return
+    
+    # Default: show current lesson or overview
+    progress = get_progress()
+    current = progress.get("current_lesson", 1)
+    lesson = get_lesson_by_id(current)
+    
+    if lesson is None:
+        # Show overview if no current lesson
+        _print(render_curriculum_overview(), no_rich)
+    else:
+        _print(render_lesson(lesson, show_all=full or show_practice), no_rich)
+
+
+@main.command()
+@click.argument("query")
+@click.option("--no-rich", is_flag=True, help="Disable rich output")
+def correspondences(query, no_rich):
+    """Show the full Liber 777 correspondence table for a sephirah or path.
+    
+    \b
+    Examples:
+      sefirot correspondences kether     Full table for a sephirah
+      sefirot correspondences 13         Full table for a path
+      sefirot correspondences "the fool" By tarot card name
+    """
+    import json
+    from .tree import get_sephirah, get_path, SEPHIROTH, PATHS
+    
+    with open(Path(__file__).parent / "data" / "correspondences.json", "r") as f:
+        corr_data = json.load(f)
+    
+    # Try to identify what the query refers to
+    s = get_sephirah(query)
+    p = get_path(query)
+    
+    if s:
+        entry = corr_data["sephiroth"].get(str(s.number))
+        if not entry:
+            click.echo(f"No correspondence data for {s.name}", err=True)
+            sys.exit(1)
+        
+        lines = []
+        lines.append(f"{'═' * 60}")
+        lines.append(f"  CORRESPONDENCES: [{s.number:02d}] {s.name.upper()}")
+        lines.append(f"  {s.hebrew}")
+        lines.append(f"{'═' * 60}")
+        lines.append(f"")
+        for key, value in entry.items():
+            label = key.replace("_", " ").title()
+            if isinstance(value, dict):
+                # e.g. divine_name has hebrew + transliteration
+                parts = [f"{k}: {v}" for k, v in value.items()]
+                lines.append(f"  {label:20s} {' | '.join(parts)}")
+            else:
+                lines.append(f"  {label:20s} {value}")
+        lines.append(f"")
+        _print("\n".join(lines), no_rich)
+        
+    elif p:
+        entry = corr_data["paths"].get(str(p.path_number))
+        if not entry:
+            click.echo(f"No correspondence data for Path {p.path_number}", err=True)
+            sys.exit(1)
+        
+        lines = []
+        lines.append(f"{'═' * 60}")
+        lines.append(f"  CORRESPONDENCES: Path {p.path_number} · {p.card}")
+        lines.append(f"  {p.letter} {p.letter_name}")
+        lines.append(f"{'═' * 60}")
+        lines.append(f"")
+        for key, value in entry.items():
+            label = key.replace("_", " ").title()
+            if isinstance(value, dict):
+                parts = [f"{k}: {v}" for k, v in value.items()]
+                lines.append(f"  {label:20s} {' | '.join(parts)}")
+            else:
+                lines.append(f"  {label:20s} {value}")
+        lines.append(f"")
+        _print("\n".join(lines), no_rich)
+        
+    else:
+        click.echo(f"Cannot identify: {query}", err=True)
+        click.echo(f"Try a sephirah name, number, path number, or tarot card name.")
+        sys.exit(1)
+
+
+@main.command()
+def walk():
+    """Launch the interactive Tree explorer (TUI)."""
+    try:
+        from .tui import SephirothApp
+        app = SephirothApp()
+        app.run()
+    except ImportError:
+        click.echo("Textual is required for the TUI. Install with: pip install textual", err=True)
+        sys.exit(1)
+
+
 if __name__ == "__main__":
     main()

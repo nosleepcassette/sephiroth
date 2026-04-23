@@ -1,0 +1,864 @@
+{
+  "sephiroth": {
+    "1": {
+      "name": "Kether",
+      "divine_name": {
+        "hebrew": "אהיה",
+        "transliteration": "Eheieh"
+      },
+      "archangel": "Metatron",
+      "angelic_order": "Chayoth Ha-Qadesh (Holy Living Creatures)",
+      "chakra": {
+        "sanskrit": "Sahasrara",
+        "location": "Crown of the head"
+      },
+      "body_part": "Crown / Skull",
+      "metal": "None (pure spirit)",
+      "gemstone": "Diamond / Clear Quartz",
+      "perfume_incense": "Olibanum (Frankincense) / White Sandalwood",
+      "plant_herb": "Almond / Banyan",
+      "animal": "White Dove / Swan",
+      "mythical_image": "An Ancient One, bearded, seated upon a throne of light, crowned with a diadem of infinite radiance. His form is vast and white, neither male nor female, and from his crown pours a blinding stream of pure white brilliance that divides into the colors of the spectrum below. The four holy living creatures surround the throne — lion, eagle, bull, and human — and their wings sing a single note that is the Word before all words.",
+      "color": "White Brilliance",
+      "element": "Spirit (quintessence)"
+    },
+    "2": {
+      "name": "Chokhmah",
+      "divine_name": {
+        "hebrew": "יה",
+        "transliteration": "Yah"
+      },
+      "archangel": "Ratziel",
+      "angelic_order": "Auphanim (Wheels)",
+      "chakra": {
+        "sanskrit": "Ajna",
+        "location": "Third eye / Between the eyebrows"
+      },
+      "body_part": "Left side of the brain / Pineal gland",
+      "metal": "Silver / Electrum",
+      "gemstone": "Star Ruby / Turquoise",
+      "perfume_incense": "Musk / Agarwood (Oud)",
+      "plant_herb": "Oak / Male Fern",
+      "animal": "Ox / Ram",
+      "mythical_image": "A Bearded Man seated upon a great throne, robed in grey and silver. In his right hand he holds a rod of light, and from his left flows the river of pure creative energy — a single lightning flash that has not yet been divided into the ten sephiroth. The Auphanim, the wheels of fire, turn about him, and the zodiacal signs wheel in their courses at his command.",
+      "color": "Grey / Silver / Pure Soft Blue",
+      "element": "Fire (of Spirit)"
+    },
+    "3": {
+      "name": "Binah",
+      "divine_name": {
+        "hebrew": "אלהים",
+        "transliteration": "Elohim"
+      },
+      "archangel": "Tzaphqiel",
+      "angelic_order": "Aralim (Thrones)",
+      "chakra": {
+        "sanskrit": "Vishuddha",
+        "location": "Throat"
+      },
+      "body_part": "Right side of the brain / Throat",
+      "metal": "Lead",
+      "gemstone": "Star Sapphire / Onyx / Pearl",
+      "perfume_incense": "Myrrh / Civet",
+      "plant_herb": "Cypress / Aloe",
+      "animal": "Dove / Vulture",
+      "mythical_image": "A Great Mother, dark and veiled, seated upon a throne of black marble between two pillars of darkness. She wears a crown of twelve stars, and about her flows the primordial sea — the waters of form that receive all creative energy and give it shape. The Aralim stand as her throne-bearers, and the veil of the Paroket stretches behind her, concealing the Supernals from the world below.",
+      "color": "Black / Dark Brown / Crimson",
+      "element": "Water (primordial)"
+    },
+    "4": {
+      "name": "Chesed",
+      "divine_name": {
+        "hebrew": "אל",
+        "transliteration": "El"
+      },
+      "archangel": "Tzadqiel",
+      "angelic_order": "Chashmalim (Brilliant Ones)",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart center (left side)"
+      },
+      "body_part": "Left arm / Lungs",
+      "metal": "Tin",
+      "gemstone": "Sapphire / Amethyst",
+      "perfume_incense": "Cedar / Ambergris",
+      "plant_herb": "Olive / Laurel",
+      "animal": "Eagle / Unicorn",
+      "mythical_image": "A Mighty King, crowned and robed in blue, seated upon a throne of alabaster and lapis lazuli. In his right hand he holds the scepter of authority, and from his left hand pours the rain of mercy that waters all the worlds below. The Chashmalim stand as his ministers, and about him rise the columns of a great temple — the architecture of benevolence, the structure of loving-kindness that expands endlessly outward.",
+      "color": "Blue / Deep Azure",
+      "element": "Water"
+    },
+    "5": {
+      "name": "Geburah",
+      "divine_name": {
+        "hebrew": "אלהים גבור",
+        "transliteration": "Elohim Gibor"
+      },
+      "archangel": "Khamael",
+      "angelic_order": "Seraphim (Burning Ones)",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus"
+      },
+      "body_part": "Right arm / Muscles",
+      "metal": "Iron",
+      "gemstone": "Ruby / Garnet / Red Granite",
+      "perfume_incense": "Dragon's Blood / Pepper / Tabernanthe (Rue)",
+      "plant_herb": "Nettle / Thistle / Holly",
+      "animal": "Lion / Bear / Wolf",
+      "mythical_image": "A Warrior King, grim and terrible, armored in red and black. In his right hand he holds a sword of flame, and in his left the scales of justice. The Seraphim burn about him like a furnace, and beneath his feet the shards of broken vessels glow with trapped light. He is the surgeon who cuts to heal, the forge that burns to temper, the pruning blade that makes the tree bear fruit.",
+      "color": "Red / Scarlet / Crimson",
+      "element": "Fire"
+    },
+    "6": {
+      "name": "Tiphareth",
+      "divine_name": {
+        "hebrew": "אלהים ועד",
+        "transliteration": "Eloah va-Da'at"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Malachim (Kings)",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart center (center)"
+      },
+      "body_part": "Heart / Chest / Torso",
+      "metal": "Gold",
+      "gemstone": "Topaz / Sunstone / Yellow Diamond",
+      "perfume_incense": "Olibanum (Frankincense) / Cinnamon / Benzoin",
+      "plant_herb": "Sunflower / Acacia / Bay",
+      "animal": "Phoenix / Lion / Child",
+      "mythical_image": "A Child upon a throne of gold, or a King sacrificed and risen, or the Adam Kadmon — the Primordial Human — shining with solar radiance. His face is the sun at noon, and in his hands he holds the Rosy Cross — the union of mercy and severity, of love and law. The Malachim serve him as the kings of the earth serve the sun, and about him rise the four rivers of paradise that flow from the heart of all worlds.",
+      "color": "Gold / Yellow / Rich Salmon",
+      "element": "Air (of Spirit)"
+    },
+    "7": {
+      "name": "Netzach",
+      "divine_name": {
+        "hebrew": "יהוה צבאות",
+        "transliteration": "YHVH Tzabaoth"
+      },
+      "archangel": "Haniel",
+      "angelic_order": "Elohim (Gods)",
+      "chakra": {
+        "sanskrit": "Swadhisthana",
+        "location": "Sacral center / Below the navel"
+      },
+      "body_part": "Hips / Loins / Left leg",
+      "metal": "Copper",
+      "gemstone": "Emerald / Rose Quartz / Turquoise",
+      "perfume_incense": "Rose / Sandalwood / Myrtle",
+      "plant_herb": "Rose / Myrtle / Apple",
+      "animal": "Lynx / Sparrow / Deer",
+      "mythical_image": "A Beautiful Woman, naked and green-girdled, standing in a garden of roses and myrtle. About her dance the Elohim — the divine forces of nature — and from her flows the irresistible current of desire, attraction, and aesthetic force. She holds a mirror in which all beauty is reflected, and the light that plays upon it is the green ray of Venus at her hour of rising.",
+      "color": "Green / Emerald",
+      "element": "Fire (of Nature)"
+    },
+    "8": {
+      "name": "Hod",
+      "divine_name": {
+        "hebrew": "אלהים צבאות",
+        "transliteration": "Elohim Tzabaoth"
+      },
+      "archangel": "Michael",
+      "angelic_order": "Beni Elohim (Sons of God)",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Navel / Solar plexus (right side)"
+      },
+      "body_part": "Right leg / Kidneys",
+      "metal": "Quicksilver (Mercury)",
+      "gemstone": "Opal / Yellow Agate / Peridot",
+      "perfume_incense": "Storax / Mastic / Lavender",
+      "plant_herb": "Lavender / Fern / Mandrake",
+      "animal": "Hermes' Ibis / Monkey / Spider",
+      "mythical_image": "A Hermaphrodite Figure, robed in orange and yellow, standing between two pillars of language — one of speech, one of writing. In one hand the Figure holds a book of names and numbers, and in the other a stylus that writes in fire upon the air. The Beni Elohim stand in ordered ranks about the throne of intellect, and the web of language, mathematics, and form stretches outward from this point to the edges of creation.",
+      "color": "Orange / Amber / Yellow-Grey",
+      "element": "Water (of Mind)"
+    },
+    "9": {
+      "name": "Yesod",
+      "divine_name": {
+        "hebrew": "שדי אל חי",
+        "transliteration": "Shaddai el Chai"
+      },
+      "archangel": "Gabriel",
+      "angelic_order": "Kerubim (Cherubim)",
+      "chakra": {
+        "sanskrit": "Muladhara",
+        "location": "Base of spine / Perineum"
+      },
+      "body_part": "Reproductive organs / Feet",
+      "metal": "Silver",
+      "gemstone": "Moonstone / Pearl / Quartz Crystal",
+      "perfume_incense": "Jasmine / Camphor / White Sandalwood",
+      "plant_herb": "Willow / Mugwort / Lotus",
+      "animal": "Elephant / Horse / Moth",
+      "mythical_image": "A Beautiful Young Man, very strong, standing upon the crescent moon in a sea of silver light. He is the foundation — the astral template upon which all physical forms are first impressed. About him the Kerubim guard the gates of the dream-world, and the images of all things that will ever manifest shimmer in the silver mirror that is his realm. He holds the cup of the great waters, and the visions of the night rise from it like mist.",
+      "color": "Violet / Purple / Silver",
+      "element": "Air (of Water)"
+    },
+    "10": {
+      "name": "Malkuth",
+      "divine_name": {
+        "hebrew": "אדני הארץ",
+        "transliteration": "Adonai ha-Aretz"
+      },
+      "archangel": "Sandalphon",
+      "angelic_order": "Ishim (Souls of Fire / Human Beings)",
+      "chakra": {
+        "sanskrit": "Muladhara (grounded)",
+        "location": "Base of spine / Feet / Earth contact"
+      },
+      "body_part": "Feet / Entire body as a whole",
+      "metal": "Lead / All metals in combination",
+      "gemstone": "Rock Crystal / Salt / Jet (citrine, olive, russet, black quartered)",
+      "perfume_incense": "Dittany of Crete / Pine resin / Patchouli",
+      "plant_herb": "Wheat / Rue / Mandrake root",
+      "animal": "Bull / Ass / Earthworm",
+      "mythical_image": "A Young Woman, crowned and enthroned, seated upon the earth itself. She is the Bride, the Queen, the Kingdom. Beneath her the four elements are quartered: citrine for Air, olive for Water, russet for Fire, and black for Earth. The Ishim — the souls of the living — are her subjects, and she holds the four-part scepter that channels the light of the nine sephiroth above into the material world. She is the final vessel: the place where all the light that could not be held by the higher vessels finally comes to rest.",
+      "color": "Citrine / Olive / Russet / Black (quartered)",
+      "element": "Earth (the four elements combined)"
+    }
+  },
+  "paths": {
+    "11": {
+      "name": "Kether-Chokhmah",
+      "tarot_card": "The Fool",
+      "hebrew_letter": {
+        "character": "א",
+        "name": "Aleph",
+        "meaning": "Ox"
+      },
+      "astrology": "Air",
+      "divine_name": {
+        "hebrew": "אהיה",
+        "transliteration": "Eheieh"
+      },
+      "archangel": "Metatron",
+      "angelic_order": "Chayoth Ha-Qadesh",
+      "chakra": {
+        "sanskrit": "Sahasrara",
+        "location": "Crown"
+      },
+      "body_part": "Respiratory system / Breath",
+      "metal": "None (pure spirit)",
+      "gemstone": "Diamond / Clear Quartz",
+      "perfume_incense": "Galbanum / Air-based incenses",
+      "plant_herb": "Aspen / Mastic tree",
+      "animal": "Eagle / Human face (of the Chayoth)",
+      "mythical_image": "A radiant youth, the Fool, steps from the crown of light into the void. Above him the sun shines white, and below him the abyss gapes — but he does not fall. The wind catches him. The ox pulls him forward. The Aleph — the breath of God — fills his lungs before he has a name or a destination. He is pure potential in motion, the first stirring of the Infinite toward manifestation.",
+      "color": "Bright Pale Yellow",
+      "element": "Air"
+    },
+    "12": {
+      "name": "Kether-Binah",
+      "tarot_card": "The Magician",
+      "hebrew_letter": {
+        "character": "ב",
+        "name": "Beth",
+        "meaning": "House"
+      },
+      "astrology": "Mercury",
+      "divine_name": {
+        "hebrew": "אלהים צבאות",
+        "transliteration": "Elohim Tzabaoth"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Beni Elohim",
+      "chakra": {
+        "sanskrit": "Vishuddha",
+        "location": "Throat"
+      },
+      "body_part": "Hands / Nervous system",
+      "metal": "Quicksilver (Mercury)",
+      "gemstone": "Opal / Agate",
+      "perfume_incense": "Storax / Mastic",
+      "plant_herb": "Fern / Lavender / Mandrake",
+      "animal": "Ibis / Monkey / Swallow",
+      "mythical_image": "The Magician stands at his altar, one hand raised to the heavens and one pointing to the earth. About him the four tools float in mid-air — wand, cup, sword, pentacle — and the house of Beth encloses them all. He is Mercury: the messenger, the trickster, the one who translates divine will into material form. The Word that creates flows through him, and the house he builds is the cosmos itself.",
+      "color": "Yellow / Amber",
+      "element": "Air"
+    },
+    "13": {
+      "name": "Kether-Tiphareth",
+      "tarot_card": "The High Priestess",
+      "hebrew_letter": {
+        "character": "ג",
+        "name": "Gimel",
+        "meaning": "Camel"
+      },
+      "astrology": "Moon",
+      "divine_name": {
+        "hebrew": "שדי אל חי",
+        "transliteration": "Shaddai el Chai"
+      },
+      "archangel": "Gabriel",
+      "angelic_order": "Kerubim",
+      "chakra": {
+        "sanskrit": "Ajna",
+        "location": "Third eye"
+      },
+      "body_part": "Breasts / Reproductive system",
+      "metal": "Silver",
+      "gemstone": "Moonstone / Pearl / Crystal",
+      "perfume_incense": "Jasmine / Camphor / Onycha",
+      "plant_herb": "Willow / Mugwort / Lotus",
+      "animal": "Camel / Hound / Owl",
+      "mythical_image": "The High Priestess sits between the pillars of the Temple, the veil of the Paroket behind her. She is the Moon — the reflector of the Sun's light, the guardian of the threshold between the known and the unknown. The camel (Gimel) crosses the desert of the Abyss, bearing the initiate from the Supernals to the heart of the Tree. Her scroll is half-unrolled: what is written there can only be read by those who have crossed the desert on foot.",
+      "color": "Blue / Silver / White",
+      "element": "Water"
+    },
+    "14": {
+      "name": "Chokhmah-Binah",
+      "tarot_card": "The Empress",
+      "hebrew_letter": {
+        "character": "ד",
+        "name": "Daleth",
+        "meaning": "Door"
+      },
+      "astrology": "Venus",
+      "divine_name": {
+        "hebrew": "יהוה צבאות",
+        "transliteration": "YHVH Tzabaoth"
+      },
+      "archangel": "Haniel",
+      "angelic_order": "Elohim",
+      "chakra": {
+        "sanskrit": "Swadhisthana",
+        "location": "Sacral center"
+      },
+      "body_part": "Womb / Neck / Throat",
+      "metal": "Copper",
+      "gemstone": "Emerald / Rose Quartz",
+      "perfume_incense": "Rose / Sandalwood / Myrtle",
+      "plant_herb": "Rose / Apple / Myrtle",
+      "animal": "Sparrow / Dove / Swan",
+      "mythical_image": "The Empress sits in her garden of wheat and wildflowers, the Daleth — the door — opening between the Father (Chokhmah) and the Mother (Binah). She is Venus: the green force of nature, the door of birth through which all form enters manifestation. Her throne is the fertile earth, and from her flows the milk of the Mother that nourishes all creation.",
+      "color": "Green / Emerald / Rose",
+      "element": "Earth"
+    },
+    "15": {
+      "name": "Chokhmah-Tiphareth",
+      "tarot_card": "The Emperor",
+      "hebrew_letter": {
+        "character": "ה",
+        "name": "He",
+        "meaning": "Window"
+      },
+      "astrology": "Aries",
+      "divine_name": {
+        "hebrew": "אלהים גבור",
+        "transliteration": "Elohim Gibor"
+      },
+      "archangel": "Khamael",
+      "angelic_order": "Seraphim",
+      "chakra": {
+        "sanskrit": "Ajna",
+        "location": "Third eye / Forehead"
+      },
+      "body_part": "Head / Forehead",
+      "metal": "Iron / Gold",
+      "gemstone": "Ruby / Red Jasper",
+      "perfume_incense": "Dragon's Blood / Pepper / Rue",
+      "plant_herb": "Nettle / Thistle / Mustard",
+      "animal": "Ram / Lion / Hawk",
+      "mythical_image": "The Emperor sits upon his throne of stone, legs crossed in the shape of the letter He. Behind him the window opens — the window of Aries through which the creative fire of Chokhmah passes into the structured beauty of Tiphareth. He is the ram who breaks through the wall of the new year, the first force of spring. His scepter is the Ankh, and his rule is the law that makes creation possible: without structure, energy dissipates.",
+      "color": "Red / Scarlet / Crimson",
+      "element": "Fire"
+    },
+    "16": {
+      "name": "Chokhmah-Chesed",
+      "tarot_card": "The Hierophant",
+      "hebrew_letter": {
+        "character": "ו",
+        "name": "Vav",
+        "meaning": "Nail / Hook"
+      },
+      "astrology": "Taurus",
+      "divine_name": {
+        "hebrew": "אל",
+        "transliteration": "El"
+      },
+      "archangel": "Tzadqiel",
+      "angelic_order": "Chashmalim",
+      "chakra": {
+        "sanskrit": "Vishuddha",
+        "location": "Throat / Neck"
+      },
+      "body_part": "Neck / Spine",
+      "metal": "Copper / Tin",
+      "gemstone": "Emerald / Topaz",
+      "perfume_incense": "Cedar / Storax / Benzoin",
+      "plant_herb": "Olive / Apple / Lily",
+      "animal": "Bull / Ox / Bee",
+      "mythical_image": "The Hierophant sits between the pillars of mercy and teaching, flanked by two acolytes. The Vav — the nail — connects heaven to earth, wisdom to mercy, the flash of inspiration to the temple that holds it. Taurus grounds the thunderbolt of Chokhmah into the patient abundance of Chesed. He is the bull of doctrine: the teaching that does not merely inform but transmits — the nail that fastens the divine word to the human ear.",
+      "color": "Red-Orange / Deep Red",
+      "element": "Earth"
+    },
+    "17": {
+      "name": "Binah-Tiphareth",
+      "tarot_card": "The Lovers",
+      "hebrew_letter": {
+        "character": "ז",
+        "name": "Zayin",
+        "meaning": "Sword / Weapon"
+      },
+      "astrology": "Gemini",
+      "divine_name": {
+        "hebrew": "אלהים",
+        "transliteration": "Elohim"
+      },
+      "archangel": "Tzaphqiel",
+      "angelic_order": "Aralim",
+      "chakra": {
+        "sanskrit": "Vishuddha",
+        "location": "Throat / Shoulders"
+      },
+      "body_part": "Arms / Shoulders / Lungs",
+      "metal": "Quicksilver / Silver alloy",
+      "gemstone": "Agate / Aquamarine",
+      "perfume_incense": "Storax / Lavender / Mastic",
+      "plant_herb": "Fern / Lavender / Orchid",
+      "animal": "Twins / Magpie / Parrot",
+      "mythical_image": "The Lovers stand before the winged angel, the tree of knowledge behind one, the tree of life behind the other. The Zayin — the sword — divides them even as it unites them. Gemini is the sign of the twins, the two who are one, the choice that creates identity. This path connects the Great Mother (Binah) to the Beauty of the Son (Tiphareth), and the sword that cuts between them is the blade of discrimination: the capacity to see the two as separate, and to choose.",
+      "color": "Orange / Pale Mauve / Yellow-Grey",
+      "element": "Air"
+    },
+    "18": {
+      "name": "Binah-Geburah",
+      "tarot_card": "The Chariot",
+      "hebrew_letter": {
+        "character": "ח",
+        "name": "Cheth",
+        "meaning": "Fence / Enclosure"
+      },
+      "astrology": "Cancer",
+      "divine_name": {
+        "hebrew": "אלהים גבור",
+        "transliteration": "Elohim Gibor"
+      },
+      "archangel": "Khamael",
+      "angelic_order": "Seraphim",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart / Chest"
+      },
+      "body_part": "Chest / Breast / Stomach",
+      "metal": "Silver / Iron",
+      "gemstone": "Moonstone / Beryl",
+      "perfume_incense": "Onycha / Camphor / Myrrh",
+      "plant_herb": "Willow / Lotus / Lily",
+      "animal": "Crab / Tortoise / Sphinx",
+      "mythical_image": "The Charioteer thunders between Understanding and Severity, his vehicle drawn by two sphinxes — one black, one white. The Cheth — the fence — encloses him, protects him, carries him forward. Cancer is the sign of the home, the shell, the protective enclosure that becomes a vehicle. The mother's understanding (Binah) becomes the warrior's severity (Geburah) when the enclosure must become the chariot that rides out to meet what threatens it.",
+      "color": "Amber / Silver-Blue / Maroon",
+      "element": "Water"
+    },
+    "19": {
+      "name": "Chesed-Geburah",
+      "tarot_card": "Strength",
+      "hebrew_letter": {
+        "character": "ט",
+        "name": "Teth",
+        "meaning": "Snake"
+      },
+      "astrology": "Leo",
+      "divine_name": {
+        "hebrew": "אלהים ועד",
+        "transliteration": "Eloah va-Da'at"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Malachim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus / Heart"
+      },
+      "body_part": "Heart / Spine / Solar plexus",
+      "metal": "Gold / Iron",
+      "gemstone": "Topaz / Sunstone / Peridot",
+      "perfume_incense": "Frankincense / Cinnamon / Laurel",
+      "plant_herb": "Sunflower / Bay / Marigold",
+      "animal": "Lion / Serpent / Cat",
+      "mythical_image": "A woman opens the mouth of a lion with bare hands. She does not fight him — she loves him. The Teth — the snake — coils within, the internal fire of Leo that is the sun's power dwelling in the heart. This horizontal path is the direct meeting of Mercy and Severity, and neither wins. The lion is the force of Geburah; the woman's gentleness is the force of Chesed. Together they are Strength: not the victory of one over the other, but the power that holds both.",
+      "color": "Yellow / Gold / Amber",
+      "element": "Fire"
+    },
+    "20": {
+      "name": "Chesed-Tiphareth",
+      "tarot_card": "The Hermit",
+      "hebrew_letter": {
+        "character": "י",
+        "name": "Yod",
+        "meaning": "Hand"
+      },
+      "astrology": "Virgo",
+      "divine_name": {
+        "hebrew": "אלהים ועד",
+        "transliteration": "Eloah va-Da'at"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Malachim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus / Abdomen"
+      },
+      "body_part": "Hands / Intestines / Abdomen",
+      "metal": "Quicksilver / Gold",
+      "gemstone": "Peridot / Yellow Agate",
+      "perfume_incense": "Narcissus / Mastic / Fennel",
+      "plant_herb": "Wheat / Vervain / Sage",
+      "animal": "Hermit Crab / Virgin / Bee",
+      "mythical_image": "The Hermit stands upon a mountain peak, his lantern raised. The Yod — the hand, the seed, the smallest letter that contains all others — is the light in his palm. He walks from Chesed's expansive mercy to Tiphareth's integrated beauty, and the path requires withdrawal. Virgo is the sign of the harvest, the separation of wheat from chaff, the discrimination that knows what to keep and what to release. His light is the single seed from which the whole Tree grows.",
+      "color": "Yellow-Green / Grey / Slate",
+      "element": "Earth"
+    },
+    "21": {
+      "name": "Geburah-Chesed",
+      "tarot_card": "Wheel of Fortune",
+      "hebrew_letter": {
+        "character": "כ",
+        "name": "Kaph",
+        "meaning": "Palm of the Hand"
+      },
+      "astrology": "Jupiter",
+      "divine_name": {
+        "hebrew": "אל",
+        "transliteration": "El"
+      },
+      "archangel": "Tzadqiel",
+      "angelic_order": "Chashmalim",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart / Chest"
+      },
+      "body_part": "Hands / Liver",
+      "metal": "Tin",
+      "gemstone": "Sapphire / Amethyst / Lapis Lazuli",
+      "perfume_incense": "Cedar / Ambergris / Nutmeg",
+      "plant_herb": "Oak / Olive / Laurel",
+      "animal": "Eagle / Whale / Unicorn",
+      "mythical_image": "The great Wheel turns, and upon it the Sphinx, the Snake, and the Anubis rise and fall in perpetual cycle. The Kaph — the palm — grasps and releases, opens and closes. Jupiter is the planet of expansion, the ruler of Chesed, and this path returns the severity of Geburah to the mercy from which it was born. The wheel turns: what is taken is given back, what is cut is healed, what is confined is released. The hand of fortune opens.",
+      "color": "Blue / Violet / Purple",
+      "element": "Fire (of expansion)"
+    },
+    "22": {
+      "name": "Geburah-Tiphareth",
+      "tarot_card": "Justice",
+      "hebrew_letter": {
+        "character": "ל",
+        "name": "Lamed",
+        "meaning": "Ox-Goad"
+      },
+      "astrology": "Libra",
+      "divine_name": {
+        "hebrew": "אלהים ועד",
+        "transliteration": "Eloah va-Da'at"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Malachim",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart / Diaphragm"
+      },
+      "body_part": "Gall bladder / Kidneys / Loins",
+      "metal": "Tin / Copper alloy",
+      "gemstone": "Emerald / Jade / Aquamarine",
+      "perfume_incense": "Galbanum / Aloes / Mint",
+      "plant_herb": "Aloe / Mints / Flax",
+      "animal": "Elephant / Scales (balanced creatures)",
+      "mythical_image": "Justice sits between Severity and Beauty, the sword in her right hand and the scales in her left. The Lamed — the ox-goad — prods, corrects, drives toward equilibrium. Libra is the sign of the balance, and this path demands that every force of Geburah be weighed against its consequence in Tiphareth. The goad does not punish — it teaches. The sword does not wound — it divides accurately. Justice is not severity tempered by mercy; it is the precise measurement that makes both possible.",
+      "color": "Emerald Green / Blue-Green",
+      "element": "Air"
+    },
+    "23": {
+      "name": "Geburah-Hod",
+      "tarot_card": "The Hanged Man",
+      "hebrew_letter": {
+        "character": "מ",
+        "name": "Mem",
+        "meaning": "Water"
+      },
+      "astrology": "Water (Elemental)",
+      "divine_name": {
+        "hebrew": "שדי אל חי",
+        "transliteration": "Shaddai el Chai"
+      },
+      "archangel": "Gabriel",
+      "angelic_order": "Kerubim",
+      "chakra": {
+        "sanskrit": "Swadhisthana",
+        "location": "Sacral center"
+      },
+      "body_part": "Blood / Fluids / Lymphatic system",
+      "metal": "Silver / Lead",
+      "gemstone": "Moonstone / Beryl / Aquamarine",
+      "perfume_incense": "Myrrh / Onycha / Benzoin",
+      "plant_herb": "Willow / Water Lily / Reed",
+      "animal": "Fish / Serpent / Dolphin",
+      "mythical_image": "The Hanged Man hangs by one foot from a T-cross, his face serene, a golden halo about his head. Mem — the great waters — flood the path between Severity and Splendor. This is not punishment but surrender: the voluntary inversion that reveals what the upright position conceals. Water flows down, always down, and the Hanged Man has learned to flow with it. The judgment of Geburah, surrendered to the waters of Mem, becomes the vision of Hod — but only when you stop trying to see from above.",
+      "color": "Deep Blue / Sea Green / Indigo",
+      "element": "Water"
+    },
+    "24": {
+      "name": "Tiphareth-Netzach",
+      "tarot_card": "Death",
+      "hebrew_letter": {
+        "character": "נ",
+        "name": "Nun",
+        "meaning": "Fish"
+      },
+      "astrology": "Scorpio",
+      "divine_name": {
+        "hebrew": "יהוה צבאות",
+        "transliteration": "YHVH Tzabaoth"
+      },
+      "archangel": "Haniel",
+      "angelic_order": "Elohim",
+      "chakra": {
+        "sanskrit": "Swadhisthana",
+        "location": "Genitals / Sacral"
+      },
+      "body_part": "Reproductive organs / Bowels / Genitals",
+      "metal": "Iron / Plutonium",
+      "gemstone": "Snakestone / Obsidian / Bloodstone",
+      "perfume_incense": "Dragon's Blood / Pepper / Opium resin",
+      "plant_herb": "Nettle / Thistle / Hemlock",
+      "animal": "Scorpion / Serpent / Eagle / Phoenix",
+      "mythical_image": "The skeletal horseman rides from the heart of the Tree to the realm of nature and desire. Nun — the fish — swims in the deep waters of transformation. Scorpio is the sign of death and rebirth, the three-fold mystery of the scorpion (who stings itself), the serpent (who sheds its skin), and the eagle (who rises above). Death is not ending but transition: the beauty of Tiphareth must die to its current form to be reborn as the vital force of Netzach.",
+      "color": "Green-Black / Dark Crimson / Russet",
+      "element": "Water"
+    },
+    "25": {
+      "name": "Tiphareth-Yesod",
+      "tarot_card": "Temperance",
+      "hebrew_letter": {
+        "character": "ס",
+        "name": "Samekh",
+        "meaning": "Prop / Support"
+      },
+      "astrology": "Sagittarius",
+      "divine_name": {
+        "hebrew": "שדי אל חי",
+        "transliteration": "Shaddai el Chai"
+      },
+      "archangel": "Gabriel",
+      "angelic_order": "Kerubim",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart / Hips"
+      },
+      "body_part": "Hips / Thighs / Liver",
+      "metal": "Tin / Quicksilver",
+      "gemstone": "Jacinth / Turquoise / Amethyst",
+      "perfume_incense": "Lignum Aloes / Cedar / Saffron",
+      "plant_herb": "Rush / Reed / Dandelion",
+      "animal": "Horse / Centaur / Dog",
+      "mythical_image": "The Angel of Temperance stands with one foot in the pool and one on the land, pouring water between two golden cups. Samekh — the prop — supports the bridge between conscious beauty (Tiphareth) and the subconscious foundation (Yesod). Sagittarius is the centaur: half human, half beast, the archer whose arrow flies from the heart toward the horizon. The mixing is the work: the alchemy that transforms raw consciousness into the substance of dreams.",
+      "color": "Blue / Violet / Deep Purple",
+      "element": "Fire"
+    },
+    "26": {
+      "name": "Tiphareth-Hod",
+      "tarot_card": "The Devil",
+      "hebrew_letter": {
+        "character": "ע",
+        "name": "Ayin",
+        "meaning": "Eye"
+      },
+      "astrology": "Capricorn",
+      "divine_name": {
+        "hebrew": "אלהים צבאות",
+        "transliteration": "Elohim Tzabaoth"
+      },
+      "archangel": "Michael",
+      "angelic_order": "Beni Elohim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus / Knees"
+      },
+      "body_part": "Knees / Bones / Skin / Teeth",
+      "metal": "Lead / Iron",
+      "gemstone": "Jet / Black Diamond / Onyx",
+      "perfume_incense": "Musk / Civet / Asafoetida",
+      "plant_herb": "Aconite / Hemlock / Yew",
+      "animal": "Goat / Satyr / Baboon",
+      "mythical_image": "The Devil sits upon his black throne, two figures chained at his feet — but the chains are loose. Ayin — the eye — sees what it desires, and Capricorn climbs the mountain of ambition with patient, relentless will. This path connects the heart (Tiphareth) to the intellect (Hod) through the domain of attachment. The eye is the fountain: what pours from it is whatever has been poured into it. The chains are chosen. The bondage is self-imposed. The Devil's teaching: you are only trapped by what you refuse to see.",
+      "color": "Black / Indigo / Dark Brown",
+      "element": "Earth"
+    },
+    "27": {
+      "name": "Netzach-Hod",
+      "tarot_card": "The Tower",
+      "hebrew_letter": {
+        "character": "פ",
+        "name": "Pe",
+        "meaning": "Mouth"
+      },
+      "astrology": "Mars",
+      "divine_name": {
+        "hebrew": "אלהים גבור",
+        "transliteration": "Elohim Gibor"
+      },
+      "archangel": "Khamael",
+      "angelic_order": "Seraphim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus"
+      },
+      "body_part": "Mouth / Jaw / Face / Left ear",
+      "metal": "Iron / Steel",
+      "gemstone": "Ruby / Garnet / Red Jasper",
+      "perfume_incense": "Dragon's Blood / Pepper / Tobacco",
+      "plant_herb": "Nettle / Thistle / Garlic / Hops",
+      "animal": "Wolf / Shark / Ram",
+      "mythical_image": "The Tower of Babel crumbles. Lightning strikes from the mouth of God — Pe — and the structure that separated nature (Netzach) from intellect (Hod) shatters. The mouth speaks, and the Word is fire. Mars drives the lightning, and the two figures fall: one is desire, one is thought, and neither can maintain the false structure that kept them apart. The Tower is necessary destruction: the violent dialogue between what you want and what you think you should want, resolved by the fire that burns the lie between them.",
+      "color": "Red / Scarlet / Vivid Orange",
+      "element": "Fire"
+    },
+    "28": {
+      "name": "Netzach-Yesod",
+      "tarot_card": "The Star",
+      "hebrew_letter": {
+        "character": "צ",
+        "name": "Tzaddi",
+        "meaning": "Fishhook"
+      },
+      "astrology": "Aquarius",
+      "divine_name": {
+        "hebrew": "שדי אל חי",
+        "transliteration": "Shaddai el Chai"
+      },
+      "archangel": "Gabriel",
+      "angelic_order": "Kerubim",
+      "chakra": {
+        "sanskrit": "Anahata",
+        "location": "Heart / Ankles"
+      },
+      "body_part": "Ankles / Calves / Circulatory system",
+      "metal": "Uranium / Silver",
+      "gemstone": "Crystal / Star Sapphire / Aquamarine",
+      "perfume_incense": "Galbanum / Frankincense / Air-based incenses",
+      "plant_herb": "Fern / Orchid / Anemone",
+      "animal": "Peacock / Eagle / Water-bearer",
+      "mythical_image": "The Star kneels at the water's edge, pouring from two jugs — one to the pool, one to the earth. Eight stars blaze above her. The Tzaddi — the fishhook — draws beauty from the depths and offers it to the imaginal realm. Aquarius is the water-bearer: not the water itself but the one who pours it, the one who channels inspiration from the infinite into the finite. This path is the drawing-up: what is below becomes what is above. The fishhook catches the image that rises from the deep.",
+      "color": "Violet / Sky Blue / Pale Green",
+      "element": "Air"
+    },
+    "29": {
+      "name": "Netzach-Hod",
+      "tarot_card": "The Moon",
+      "hebrew_letter": {
+        "character": "ק",
+        "name": "Qoph",
+        "meaning": "Back of the Head"
+      },
+      "astrology": "Pisces",
+      "divine_name": {
+        "hebrew": "אלהים צבאות",
+        "transliteration": "Elohim Tzabaoth"
+      },
+      "archangel": "Michael",
+      "angelic_order": "Beni Elohim",
+      "chakra": {
+        "sanskrit": "Swadhisthana",
+        "location": "Sacral / Back of head"
+      },
+      "body_part": "Back of head / Feet / Lymphatic system",
+      "metal": "Silver / Tin",
+      "gemstone": "Moonstone / Pearl / Chrysolite",
+      "perfume_incense": "Camphor / Jasmine / Myrrh",
+      "plant_herb": "Willow / Poppy / Seaweed",
+      "animal": "Fish / Dolphin / Crustacean / Wolf",
+      "mythical_image": "The Moon illuminates a landscape of crustaceans and howling dogs, a path winding between two towers into the mountains. Qoph — the back of the head — is what you cannot see: the unconscious, the reflexive, the instinctual. Pisces is the sign of the two fish swimming in opposite directions, the division that is also a unity. This path connects emotional force (Netzach) to intellectual structure (Hod) through the realm of dreams, projections, and the half-seen. The moonlight is reflected, not direct. What you see is not what is there.",
+      "color": "Crimson / Ultra-Violet / Silvery-Blue",
+      "element": "Water"
+    },
+    "30": {
+      "name": "Hod-Yesod",
+      "tarot_card": "The Sun",
+      "hebrew_letter": {
+        "character": "ר",
+        "name": "Resh",
+        "meaning": "Head"
+      },
+      "astrology": "Sun",
+      "divine_name": {
+        "hebrew": "אלהים ועד",
+        "transliteration": "Eloah va-Da'at"
+      },
+      "archangel": "Raphael",
+      "angelic_order": "Malachim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus / Heart"
+      },
+      "body_part": "Head / Face / Heart",
+      "metal": "Gold",
+      "gemstone": "Topaz / Sunstone / Chrysolite",
+      "perfume_incense": "Frankincense / Cinnamon / Laurel",
+      "plant_herb": "Sunflower / Acacia / Bay Laurel",
+      "animal": "Lion / Child / Phoenix",
+      "mythical_image": "The Sun blazes in its full glory, and two children dance in a walled garden. Resh — the head — is the seat of consciousness, the solar principle made manifest. This path connects intellect and structure (Hod) to the imaginal foundation (Yesod) through the clarity of solar consciousness. What has been thought through can now be imagined. What has been structured can now be dreamed. The children dance because the work of analysis is complete — the head meets the dream, and both are illuminated.",
+      "color": "Gold / Yellow / Orange",
+      "element": "Fire"
+    },
+    "31": {
+      "name": "Yesod-Malkuth",
+      "tarot_card": "Judgement",
+      "hebrew_letter": {
+        "character": "ש",
+        "name": "Shin",
+        "meaning": "Tooth"
+      },
+      "astrology": "Fire (Elemental)",
+      "divine_name": {
+        "hebrew": "אלהים גבור",
+        "transliteration": "Elohim Gibor"
+      },
+      "archangel": "Khamael",
+      "angelic_order": "Seraphim",
+      "chakra": {
+        "sanskrit": "Manipura",
+        "location": "Solar plexus / Base of spine"
+      },
+      "body_part": "Teeth / Nervous system / Spine",
+      "metal": "Iron / Gold",
+      "gemstone": "Ruby / Fire Opal / Garnet",
+      "perfume_incense": "Dragon's Blood / Olibanum / Cinnamon / All fire incenses",
+      "plant_herb": "Thistle / Nettle / Red Poppy / Chili",
+      "animal": "Serpent / Lion / Salamander / Phoenix",
+      "mythical_image": "The angel blows the trumpet, and the dead rise from their graves. Shin — the tooth, the three-pronged flame — burns between the imaginal realm and the material world. This is the path of incarnation: the dream taking body, the vision becoming action. Fire descends from Yesod's silver light into Malkuth's fourfold earth, and what was merely imagined now blazes into existence. The Judgement is the call to manifest — not because you are worthy, but because you are called.",
+      "color": "Red / Orange / Scarlet / Glowing Red",
+      "element": "Fire"
+    },
+    "32": {
+      "name": "Yesod-Malkuth",
+      "tarot_card": "The World",
+      "hebrew_letter": {
+        "character": "ת",
+        "name": "Tav",
+        "meaning": "Cross / Mark / Seal"
+      },
+      "astrology": "Saturn / Earth",
+      "divine_name": {
+        "hebrew": "אדני הארץ",
+        "transliteration": "Adonai ha-Aretz"
+      },
+      "archangel": "Sandalphon",
+      "angelic_order": "Ishim",
+      "chakra": {
+        "sanskrit": "Muladhara",
+        "location": "Base of spine / Feet"
+      },
+      "body_part": "Feet / Skeleton / Entire body",
+      "metal": "Lead",
+      "gemstone": "Jet / Onyx / Rock Crystal / Black Tourmaline",
+      "perfume_incense": "Dittany of Crete / Pine / Myrrh / All earth incenses",
+      "plant_herb": "Wheat / Rue / Mandrake / Comfrey",
+      "animal": "Bull / Ox / Earthworm / Blackbird",
+      "mythical_image": "The Dancer moves within the wreath of the World, the four living creatures at the corners. Tav — the cross, the seal, the mark of completion — is the final letter, the final path, the final vessel. The dream of Yesod passes through the cross of matter into the kingdom of Malkuth. The dancer is you: moving within the circle of your own completion, bearing the cross of incarnation, sealed by the covenant that says you are here, you are part of the tikkun, and the world is the place where the repair happens.",
+      "color": "Citrine / Indigo / Black / Olive / Russet / Earth tones",
+      "element": "Earth"
+    }
+  }
+}
