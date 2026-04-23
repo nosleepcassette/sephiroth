@@ -55,8 +55,8 @@ def main(ctx, cards, letters, paths, art, no_rich, natal):
     
     # Natal overlay
     if natal:
-        from .natal import render_natal_overlay
-        result = render_natal_overlay()
+        from .natal_teaching import render_natal_teaching
+        result = render_natal_teaching()
         _print(result, no_rich)
         return
     
@@ -85,6 +85,22 @@ def main(ctx, cards, letters, paths, art, no_rich, natal):
         con.print(Panel(tree_text, title="⛩ Tree of Life", border_style="bright_yellow", padding=(1, 2)))
     else:
         click.echo(tree_text)
+
+
+@main.command()
+@click.argument("name", required=False, default="maps")
+@click.option("--no-rich", is_flag=True, help="Disable rich output")
+def natal(name, no_rich):
+    """Show a natal chart mapped to the Tree as Kabbalistic teaching.
+    
+    \b
+    Examples:
+      sefirot natal           Your chart on the Tree (maps)
+      sefirot natal sarah     Someone else's chart
+    """
+    from .natal_teaching import render_natal_teaching, get_available_profiles
+    result = render_natal_teaching(name)
+    _print(result, no_rich)
 
 
 @main.command()
