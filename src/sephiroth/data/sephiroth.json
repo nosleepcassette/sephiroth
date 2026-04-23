@@ -1,0 +1,142 @@
+[
+  {
+    "number": 1,
+    "name": "Kether",
+    "hebrew": "כתר",
+    "meaning": "Crown",
+    "planet": "Primum Mobile",
+    "color": "White",
+    "pillar": "middle",
+    "position": [
+      0.5,
+      0.0
+    ],
+    "description": "The source. The undifferentiated point of pure potential. Everything emanates from here; nothing can be said about it because it precedes all categories."
+  },
+  {
+    "number": 2,
+    "name": "Chokhmah",
+    "hebrew": "חכמה",
+    "meaning": "Wisdom",
+    "planet": "Zodiac",
+    "color": "Grey/Silver",
+    "pillar": "left",
+    "position": [
+      0.0,
+      0.25
+    ],
+    "description": "The first emanation. Pure creative force, undirected energy, the spark before the flame. The masculine principle in its most abstract form."
+  },
+  {
+    "number": 3,
+    "name": "Binah",
+    "hebrew": "בינה",
+    "meaning": "Understanding",
+    "planet": "Saturn",
+    "color": "Black",
+    "pillar": "left",
+    "position": [
+      1.0,
+      0.25
+    ],
+    "description": "The primordial form. The vessel that receives Chokhmah's energy and gives it shape. The feminine principle as cosmic mother — not nurturing yet, but structuring."
+  },
+  {
+    "number": 4,
+    "name": "Chesed",
+    "hebrew": "חסד",
+    "meaning": "Mercy",
+    "planet": "Jupiter",
+    "color": "Blue",
+    "pillar": "right",
+    "position": [
+      0.0,
+      0.5
+    ],
+    "description": "Expansion, benevolence, building. The architect who constructs from Binah's blueprint. The principle of giving, growing, including."
+  },
+  {
+    "number": 5,
+    "name": "Geburah",
+    "hebrew": "גבורה",
+    "meaning": "Severity",
+    "planet": "Mars",
+    "color": "Red",
+    "pillar": "left",
+    "position": [
+      1.0,
+      0.5
+    ],
+    "description": "Contraction, discipline, destruction. The force that limits Chesed's expansion. Necessary restriction — not cruelty, but the pruning that makes the tree bear fruit."
+  },
+  {
+    "number": 6,
+    "name": "Tiphareth",
+    "hebrew": "תפארת",
+    "meaning": "Beauty",
+    "planet": "Sun",
+    "color": "Gold/Yellow",
+    "pillar": "middle",
+    "position": [
+      0.5,
+      0.5
+    ],
+    "description": "The center. The balanced point where Chesed and Geburah meet. The heart of the Tree. Where consciousness recognizes itself. The Christ/Buddha/Osiris point."
+  },
+  {
+    "number": 7,
+    "name": "Netzach",
+    "hebrew": "נצח",
+    "meaning": "Victory",
+    "planet": "Venus",
+    "color": "Green",
+    "pillar": "right",
+    "position": [
+      0.0,
+      0.75
+    ],
+    "description": "Art, beauty, instinct, feeling. The emotional life in its natural state. The force of attraction, desire, and aesthetic experience."
+  },
+  {
+    "number": 8,
+    "name": "Hod",
+    "hebrew": "הוד",
+    "meaning": "Splendor",
+    "planet": "Mercury",
+    "color": "Orange",
+    "pillar": "left",
+    "position": [
+      1.0,
+      0.75
+    ],
+    "description": "Intellect, language, structure, analysis. The mental life in its natural state. The force of naming, categorizing, and communicating."
+  },
+  {
+    "number": 9,
+    "name": "Yesod",
+    "hebrew": "יסוד",
+    "meaning": "Foundation",
+    "planet": "Moon",
+    "color": "Violet/Purple",
+    "pillar": "middle",
+    "position": [
+      0.5,
+      0.75
+    ],
+    "description": "The subconscious. The dream-world. The astral plane. Where Netzach's feeling and Hod's thought merge into the images and patterns that underlie waking reality."
+  },
+  {
+    "number": 10,
+    "name": "Malkuth",
+    "hebrew": "מלכות",
+    "meaning": "Kingdom",
+    "planet": "Earth/Elements",
+    "color": "Citrine/Olive/Russet/Black",
+    "pillar": "middle",
+    "position": [
+      0.5,
+      1.0
+    ],
+    "description": "The material world. The physical plane. Where everything manifests. The only sephirah that is NOT also a path to something beyond — it is the destination."
+  }
+]

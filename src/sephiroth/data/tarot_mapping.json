@@ -1,0 +1,310 @@
+{
+  "the-fool": {
+    "path": 11,
+    "letter": "א",
+    "letter_name": "Aleph",
+    "letter_meaning": "Ox",
+    "connects": [
+      1,
+      2
+    ],
+    "astrology": "Air",
+    "element": "Air",
+    "from_sephirah": "Kether",
+    "to_sephirah": "Chokhmah"
+  },
+  "the-magician": {
+    "path": 12,
+    "letter": "ב",
+    "letter_name": "Beth",
+    "letter_meaning": "House",
+    "connects": [
+      1,
+      3
+    ],
+    "astrology": "Mercury",
+    "element": "Air",
+    "from_sephirah": "Kether",
+    "to_sephirah": "Binah"
+  },
+  "the-high-priestess": {
+    "path": 13,
+    "letter": "ג",
+    "letter_name": "Gimel",
+    "letter_meaning": "Camel",
+    "connects": [
+      1,
+      6
+    ],
+    "astrology": "Moon",
+    "element": "Water",
+    "from_sephirah": "Kether",
+    "to_sephirah": "Tiphareth"
+  },
+  "the-empress": {
+    "path": 14,
+    "letter": "ד",
+    "letter_name": "Daleth",
+    "letter_meaning": "Door",
+    "connects": [
+      2,
+      3
+    ],
+    "astrology": "Venus",
+    "element": "Earth",
+    "from_sephirah": "Chokhmah",
+    "to_sephirah": "Binah"
+  },
+  "the-emperor": {
+    "path": 15,
+    "letter": "ה",
+    "letter_name": "He",
+    "letter_meaning": "Window",
+    "connects": [
+      2,
+      6
+    ],
+    "astrology": "Aries",
+    "element": "Fire",
+    "from_sephirah": "Chokhmah",
+    "to_sephirah": "Tiphareth"
+  },
+  "the-hierophant": {
+    "path": 16,
+    "letter": "ו",
+    "letter_name": "Vav",
+    "letter_meaning": "Nail/Hook",
+    "connects": [
+      2,
+      4
+    ],
+    "astrology": "Taurus",
+    "element": "Earth",
+    "from_sephirah": "Chokhmah",
+    "to_sephirah": "Chesed"
+  },
+  "the-lovers": {
+    "path": 17,
+    "letter": "ז",
+    "letter_name": "Zayin",
+    "letter_meaning": "Sword",
+    "connects": [
+      3,
+      6
+    ],
+    "astrology": "Gemini",
+    "element": "Air",
+    "from_sephirah": "Binah",
+    "to_sephirah": "Tiphareth"
+  },
+  "the-chariot": {
+    "path": 18,
+    "letter": "ח",
+    "letter_name": "Cheth",
+    "letter_meaning": "Fence",
+    "connects": [
+      3,
+      5
+    ],
+    "astrology": "Cancer",
+    "element": "Water",
+    "from_sephirah": "Binah",
+    "to_sephirah": "Geburah"
+  },
+  "strength": {
+    "path": 19,
+    "letter": "ט",
+    "letter_name": "Teth",
+    "letter_meaning": "Snake",
+    "connects": [
+      4,
+      5
+    ],
+    "astrology": "Leo",
+    "element": "Fire",
+    "from_sephirah": "Chesed",
+    "to_sephirah": "Geburah"
+  },
+  "the-hermit": {
+    "path": 20,
+    "letter": "י",
+    "letter_name": "Yod",
+    "letter_meaning": "Hand",
+    "connects": [
+      4,
+      6
+    ],
+    "astrology": "Virgo",
+    "element": "Earth",
+    "from_sephirah": "Chesed",
+    "to_sephirah": "Tiphareth"
+  },
+  "wheel-of-fortune": {
+    "path": 21,
+    "letter": "כ",
+    "letter_name": "Kaph",
+    "letter_meaning": "Palm",
+    "connects": [
+      5,
+      4
+    ],
+    "astrology": "Jupiter",
+    "element": "Fire",
+    "from_sephirah": "Geburah",
+    "to_sephirah": "Chesed"
+  },
+  "justice": {
+    "path": 22,
+    "letter": "ל",
+    "letter_name": "Lamed",
+    "letter_meaning": "Ox-goad",
+    "connects": [
+      5,
+      6
+    ],
+    "astrology": "Libra",
+    "element": "Air",
+    "from_sephirah": "Geburah",
+    "to_sephirah": "Tiphareth"
+  },
+  "the-hanged-man": {
+    "path": 23,
+    "letter": "מ",
+    "letter_name": "Mem",
+    "letter_meaning": "Water",
+    "connects": [
+      5,
+      8
+    ],
+    "astrology": "Water",
+    "element": "Water",
+    "from_sephirah": "Geburah",
+    "to_sephirah": "Hod"
+  },
+  "death": {
+    "path": 24,
+    "letter": "נ",
+    "letter_name": "Nun",
+    "letter_meaning": "Fish",
+    "connects": [
+      6,
+      7
+    ],
+    "astrology": "Scorpio",
+    "element": "Water",
+    "from_sephirah": "Tiphareth",
+    "to_sephirah": "Netzach"
+  },
+  "temperance": {
+    "path": 25,
+    "letter": "ס",
+    "letter_name": "Samekh",
+    "letter_meaning": "Prop",
+    "connects": [
+      6,
+      9
+    ],
+    "astrology": "Sagittarius",
+    "element": "Fire",
+    "from_sephirah": "Tiphareth",
+    "to_sephirah": "Yesod"
+  },
+  "the-devil": {
+    "path": 26,
+    "letter": "ע",
+    "letter_name": "Ayin",
+    "letter_meaning": "Eye",
+    "connects": [
+      6,
+      8
+    ],
+    "astrology": "Capricorn",
+    "element": "Earth",
+    "from_sephirah": "Tiphareth",
+    "to_sephirah": "Hod"
+  },
+  "the-tower": {
+    "path": 27,
+    "letter": "פ",
+    "letter_name": "Pe",
+    "letter_meaning": "Mouth",
+    "connects": [
+      7,
+      8
+    ],
+    "astrology": "Mars",
+    "element": "Fire",
+    "from_sephirah": "Netzach",
+    "to_sephirah": "Hod"
+  },
+  "the-star": {
+    "path": 28,
+    "letter": "צ",
+    "letter_name": "Tzaddi",
+    "letter_meaning": "Fishhook",
+    "connects": [
+      7,
+      9
+    ],
+    "astrology": "Aquarius",
+    "element": "Air",
+    "from_sephirah": "Netzach",
+    "to_sephirah": "Yesod"
+  },
+  "the-moon": {
+    "path": 29,
+    "letter": "ק",
+    "letter_name": "Qoph",
+    "letter_meaning": "Back of Head",
+    "connects": [
+      7,
+      8
+    ],
+    "astrology": "Pisces",
+    "element": "Water",
+    "from_sephirah": "Netzach",
+    "to_sephirah": "Hod"
+  },
+  "the-sun": {
+    "path": 30,
+    "letter": "ר",
+    "letter_name": "Resh",
+    "letter_meaning": "Head",
+    "connects": [
+      8,
+      9
+    ],
+    "astrology": "Sun",
+    "element": "Fire",
+    "from_sephirah": "Hod",
+    "to_sephirah": "Yesod"
+  },
+  "judgement": {
+    "path": 31,
+    "letter": "ש",
+    "letter_name": "Shin",
+    "letter_meaning": "Tooth",
+    "connects": [
+      9,
+      10
+    ],
+    "astrology": "Fire",
+    "element": "Fire",
+    "from_sephirah": "Yesod",
+    "to_sephirah": "Malkuth"
+  },
+  "the-world": {
+    "path": 32,
+    "letter": "ת",
+    "letter_name": "Tav",
+    "letter_meaning": "Cross",
+    "connects": [
+      9,
+      10
+    ],
+    "astrology": "Saturn/Earth",
+    "element": "Earth",
+    "from_sephirah": "Yesod",
+    "to_sephirah": "Malkuth"
+  }
+}

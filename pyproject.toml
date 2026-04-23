@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sephiroth"
+version = "0.3.0"
+description = "Walk the Tree of Life. Study the ten sephiroth and twenty-two paths."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "maps", email = "keaghoul@gmail.com"}]
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+sephiroth = "sephiroth.cli:main"
+sefirot = "sephiroth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sephiroth = ["data/*.json", "ref/*.txt"]

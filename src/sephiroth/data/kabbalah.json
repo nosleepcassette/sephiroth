@@ -1,0 +1,109 @@
+{
+  "ein_sof": {
+    "name": "Ein Sof",
+    "hebrew": "אין סוף",
+    "meaning": "Without End / The Infinite",
+    "description": "Before the first emanation. Before Kether. Before 'before' existed. Ein Sof is not God as we conceive God — it is not a being, not a presence, not a will. It is the infinite reality that precedes all categories, all distinctions, all existence. It is not nothing. It is not something. It is the ground from which nothing and something both arise. In Lurianic Kabbalah, Ein Sof is the light that fills all worlds and the light that surrounds all worlds — ayin (nothing) and ani (I) are the same letters rearranged. The Infinite contracts to make room for creation (tzimtzum), and in that contraction, the ten sephiroth emerge as vessels that channel the infinite light into forms that creation can receive.",
+    "key_concepts": [
+      "Ein Sof Or — the Infinite Light that fills all reality",
+      "Tzimtzum — the divine contraction/withdrawal that creates space for existence",
+      "Ein (Nothing) — the state before being, not absence but pre-presence",
+      "Ayin/Aani — the Hebrew wordplay: nothing (אין) and I (אני) share the same root"
+    ]
+  },
+  "tzimtzum": {
+    "name": "Tzimtzum",
+    "hebrew": "צמצום",
+    "meaning": "Contraction / Withdrawal",
+    "description": "Isaac Luria's radical answer to the first question: how can there be a world if God is everywhere? If the Infinite fills all space, where does creation happen? The tzimtzum is the act by which Ein Sof withdraws from a region of itself, creating a vacuum — a space of apparent absence — into which the light of creation can flow. This is not a literal emptying. God does not leave. The infinite light is still present in the 'empty' space, but it is concealed, compressed, held back so that finite beings can exist without being annihilated by the infinite presence. The tzimtzum is the first act of love in Kabbalah: the Infinite making room for something that is not itself. Every act of making space for another — in conversation, in relationship, in art — echoes the tzimtzum.",
+    "stages": [
+      "1. Ein Sof fills all — there is no 'where' that is not God",
+      "2. Contraction — God withdraws from a point, creating a chamber of apparent emptiness",
+      "3. The vacuum — this space is not truly empty; the residual light (reshimu) remains",
+      "4. The line (kav) — a beam of light enters the vacuum, carrying the divine will into the void",
+      "5. The vessels — the light is channeled into ten receptacles: the sephiroth",
+      "6. The breaking (shevirat ha-kelim) — the vessels cannot hold the full light and shatter",
+      "7. The repair (tikkun) — the task of creation is to gather the scattered sparks and restore the vessels"
+    ]
+  },
+  "shevirah": {
+    "name": "Shevirat Ha-Kelim",
+    "hebrew": "שבירת הכלים",
+    "meaning": "The Breaking of the Vessels",
+    "description": "The light of Ein Sof, channeled through the kav into the vacuum, flows into the ten vessels of the sephiroth. But the vessels — especially the lower seven, from Chesed through Malkuth — cannot contain the intensity of the divine light. They shatter. The light spills into the vacuum, carrying shards of the broken vessels with it. These shards become the material of existence — the klippot (shells/husks) that trap sparks of divine light within the apparently mundane world. This is the Kabbalistic answer to the problem of evil: evil is not a separate force. It is the result of vessels that could not hold the light, shards that trap sparks, structures that were not adequate to the reality they were meant to channel. The task of existence — YOUR task — is tikkun: the gathering of sparks, the repair of the broken vessels, the restoration of the flow.",
+    "connections": {
+      "to_tzimtzum": "The breaking follows from the contraction — space was made, light entered, vessels formed, and the lower vessels shattered",
+      "to_tikkun": "Every act of creation, compassion, and consciousness gathers sparks and repairs the vessels",
+      "to_the_fool": "The Fool's leap is the light entering the vacuum — pure potential that has not yet encountered the vessels that will break",
+      "to_the_tower": "The Tower is Shevirat Ha-Kelim in a single card — the lightning that shatters the structure that could not hold"
+    }
+  },
+  "tikkun": {
+    "name": "Tikkun Olam",
+    "hebrew": "תיקון עולם",
+    "meaning": "Repair of the World",
+    "description": "The purpose of existence. After the breaking, the scattered sparks of divine light are trapped within the klippot — the shells, the husks, the apparently dead matter of the world. Tikkun is the work of freeing those sparks. Every conscious act of creation, every moment of genuine compassion, every act of sexual union performed with sacred intention, every prayer that is truly meant — these gather sparks. They lift the fallen light back into the vessels. They repair what was broken. This is not abstract theology. This is the operating principle: the world is broken, and you are here to fix it. Not all at once. Spark by spark. Action by action. The Kabbalists taught that when enough sparks are gathered, the messianic age will dawn. Not a person — a state. A state of repair. A state where the vessels hold and the light flows freely from Ein Sof through all ten sephiroth into Malkuth without obstruction.",
+    "practices": [
+      "Devekut — cleaving to God, maintaining continuous awareness of the divine presence",
+      "Kavanah — sacred intention, directing each action toward the repair of the world",
+      "Tzedakah — righteous giving, freeing trapped sparks through material generosity",
+      "Teshuvah — return, the act of turning back toward the source when you have strayed",
+      "Study — Torah study as an act of tikkun; each word understood gathers sparks"
+    ]
+  },
+  "five_worlds": {
+    "name": "The Five Worlds",
+    "hebrew": "עולמות",
+    "meaning": "The Five Dimensions of Reality",
+    "worlds": [
+      {
+        "name": "Adam Kadmon",
+        "hebrew": "אדם קדמון",
+        "meaning": "Primordial Human",
+        "level": "Highest",
+        "description": "The archetype of humanity before humanity. The cosmic blueprint. Not a person — a pattern. The first emanation from Ein Sof, containing the potential for all that will follow. The Tree of Life in its most abstract form exists here as pure potential, before the sephiroth have differentiated.",
+        "sephiroth": "All ten in seed form"
+      },
+      {
+        "name": "Atziluth",
+        "hebrew": "אצילות",
+        "meaning": "Emanation",
+        "level": "Divine",
+        "description": "The world of pure divinity. The sephiroth exist here as archetypes — divine names, not yet forms. Kether is the crown of divine will. Chokhmah is divine wisdom. Binah is divine understanding. Nothing has descended into form yet. This is the world where God speaks and the words are still light.",
+        "sephiroth": "Kether, Chokhmah, Binah",
+        "element": "Fire",
+        "correspondence": "Yod of YHWH"
+      },
+      {
+        "name": "Briah",
+        "hebrew": "בריאה",
+        "meaning": "Creation",
+        "level": "Archangelic",
+        "description": "The world of the archangels and the throne of God. Here the divine archetypes begin to take shape. The sephiroth become thrones, palaces, chambers. This is the world of the Merkavah — the divine chariot that Ezekiel saw. The moral categories emerge here: Chesed as lovingkindness, Geburah as judgment, Tiphareth as the harmony that holds them together.",
+        "sephiroth": "Chesed, Geburah, Tiphareth",
+        "element": "Water",
+        "correspondence": "First Heh of YHWH"
+      },
+      {
+        "name": "Yetzirah",
+        "hebrew": "יצירה",
+        "meaning": "Formation",
+        "level": "Angelic",
+        "description": "The world of angels and formation. The archetypes of Briah descend into patterns — the patterns of language, number, and form. The Hebrew letters operate here as forces of creation. Netzach and Hod are the two angels who shape the forms — Netzach as the force of nature, Hod as the intelligence that patterns it. This is the world where intention becomes structure, where desire becomes language, where the unformed takes shape.",
+        "sephiroth": "Netzach, Hod",
+        "element": "Air",
+        "correspondence": "Vav of YHWH"
+      },
+      {
+        "name": "Assiyah",
+        "hebrew": "עשיה",
+        "meaning": "Action / Making",
+        "level": "Material",
+        "description": "The world of action, the material plane, the world we inhabit. Yesod is the astral plane — the dream-world where images form before they manifest. Malkuth is the physical world — the end of the line, the final vessel, the kingdom where the light is most concealed and the work of tikkun is most needed. This is where you are. This is where the sparks are hidden. This is where the repair happens.",
+        "sephiroth": "Yesod, Malkuth",
+        "element": "Earth",
+        "correspondence": "Final Heh of YHWH"
+      }
+    ]
+  }
+}

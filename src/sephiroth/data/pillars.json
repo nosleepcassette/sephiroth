@@ -1,0 +1,90 @@
+{
+  "three_pillars": {
+    "left": {
+      "name": "Pillar of Severity",
+      "hebrew": "עמוד השמאל",
+      "meaning": "Form, Structure, Limitation, Judgment",
+      "sephiroth": [3, 5, 8],
+      "sephirah_names": ["Binah", "Geburah", "Hod"],
+      "color": "black",
+      "direction": "passive",
+      "pillar_name": "Boaz",
+      "description": "The left pillar is the pillar of form. It is the constraining force — the vessel that shapes the light. Without it, the energy of the right pillar would radiate endlessly without taking shape. Binah gives birth to form. Geburah cuts and limits. Hod organizes and classifies. This pillar is not 'bad' — it is necessary. Every artist needs the discipline of form. Every lover needs the structure of commitment. Every mystic needs the container of practice. The left pillar says: the light needs a shape. The left pillar is also the pillar of suffering, because form constrains, because the vessel sometimes breaks, because limitation hurts. But without limitation, there is no creation — only formless radiance.",
+      "shadow": "When the left pillar dominates: rigidity, repression, excessive self-judgment, the critic who never stops, the container that becomes a cage. Binah becomes despair. Geburah becomes cruelty. Hod becomes obsession."
+    },
+    "middle": {
+      "name": "Pillar of Balance",
+      "hebrew": "עמוד האמצעי",
+      "meaning": "Consciousness, Harmony, Integration, The Royal Way",
+      "sephiroth": [1, 6, 9, 10],
+      "sephirah_names": ["Kether", "Tiphareth", "Yesod", "Malkuth"],
+      "color": "grey/white",
+      "direction": "balanced",
+      "pillar_name": "Middle Pillar",
+      "description": "The middle pillar is the axis. It runs from Kether (the crown) through Tiphareth (the heart) through Yesod (the foundation) to Malkuth (the kingdom). This is the path of consciousness itself — not energy (right) and not form (left) but the awareness that holds both. Kether is the source-awareness before thought. Tiphareth is the self-awareness that integrates. Yesod is the imaginal awareness that dreams. Malkuth is the embodied awareness that acts. The middle pillar is called the Royal Way because it is the path of balance — not the easy path, but the path that refuses to choose one side over the other. It holds the tension between mercy and severity, between expansion and contraction, between the urge to give everything and the need to contain something.",
+      "shadow": "When the middle pillar dominates without the others: spiritual bypass, the false peace that refuses to engage, the neutrality that is really avoidance, the consciousness that watches but never acts."
+    },
+    "right": {
+      "name": "Pillar of Mercy",
+      "hebrew": "עמוד הימין",
+      "meaning": "Force, Expansion, Love, Abundance",
+      "sephiroth": [2, 4, 7],
+      "sephirah_names": ["Chokhmah", "Chesed", "Netzach"],
+      "color": "white",
+      "direction": "active",
+      "pillar_name": "Jachin",
+      "description": "The right pillar is the pillar of force. It is the expanding energy — the light that fills the vessel. Chokhmah is the raw creative force, the flash of inspiration before it is shaped. Chesed is the expansive love that gives without limit. Netzach is the vital force of nature, the beauty that attracts, the desire that creates. This pillar is not 'good' — it is one half of creation. Without the left pillar's form, the right pillar's energy is a flood without a channel. Love without structure is chaos. Inspiration without discipline is fantasy. Beauty without form is intoxication. But without this pillar, the left pillar's vessels are empty containers — rigid, cold, lifeless.",
+      "shadow": "When the right pillar dominates: excess, indulgence, boundarylessness, the love that consumes, the inspiration that never lands, the desire that never rests. Chokhmah becomes mania. Chesed becomes suffocation. Netzach becomes addiction."
+    }
+  },
+  "triads": [
+    {
+      "name": "Supernal Triad",
+      "sephiroth": [1, 2, 3],
+      "sephirah_names": ["Kether", "Chokhmah", "Binah"],
+      "world": "Atziluth",
+      "meaning": "The head of the Tree. The divine will (Kether) divides into wisdom (Chokhmah) and understanding (Binah). This is the trinity of the intellect: intention, intuition, and reason. The Supernal Triad exists above the Abyss — the gap between the divine and the human. Da'at (Knowledge) is the invisible sephirah that sits in the Abyss where these three meet, but it is not a true sephirah. It is the state of consciousness that arises when will, wisdom, and understanding converge — and it is the most dangerous, because it can become the illusion of knowing God directly, which is the sin of the Garden.",
+      "tarot_correspondence": "The Fool, The Magician, The High Priestess — the first three Major Arcana map the journey from pure potential through active will to intuitive knowing"
+    },
+    {
+      "name": "Ethical Triad",
+      "sephiroth": [4, 5, 6],
+      "sephirah_names": ["Chesed", "Geburah", "Tiphareth"],
+      "world": "Briah",
+      "meaning": "The heart of the Tree. The moral center. Chesed (mercy) and Geburah (severity) are the two arms of divine governance, and Tiphareth (beauty) is the heart that integrates them. This is the triad of ethical life: how do you balance generosity with discipline? How do you give without being consumed? How do you set boundaries without becoming rigid? Tiphareth is the answer — not a compromise but a synthesis. Beauty is not the average of mercy and severity. Beauty is the place where both are fully present and neither dominates.",
+      "tarot_correspondence": "The Emperor, The Hierophant/Justice area — the central cards of authority and moral law"
+    },
+    {
+      "name": "Astral Triad",
+      "sephiroth": [7, 8, 9],
+      "sephirah_names": ["Netzach", "Hod", "Yesod"],
+      "world": "Yetzirah",
+      "meaning": "The triad of manifestation. Netzach (victory/nature) and Hod (splendor/intellect) are the forces that shape reality before it materializes. Netzach is the emotional charge — desire, attraction, beauty. Hod is the intellectual structure — language, system, form. Yesod is the astral plane where they meet — the world of images, dreams, and archetypes that precedes physical existence. This is the realm of magic in the operative sense: the place where intention (Hod) charged with desire (Netzach) takes imaginal form (Yesod) before manifesting in action.",
+      "tarot_correspondence": "The Devil, The Tower, The Star, The Moon — the cards of the lower Tree, where cosmic patterns meet human psychology"
+    }
+  ],
+  "lightning_flash": {
+    "name": "Lightning Flash",
+    "hebrew": "ברק",
+    "meaning": "The path of emanation from Ein Sof to Malkuth",
+    "order": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "sephirah_names": ["Kether", "Chokhmah", "Binah", "Chesed", "Geburah", "Tiphareth", "Netzach", "Hod", "Yesod", "Malkuth"],
+    "description": "The lightning flash is the sequence in which divine energy descends from Ein Sof through the ten sephiroth into manifestation. It is not a path you walk — it is the path reality walks. God emanates Kether (will), which flows into Chokhmah (wisdom), which flows into Binah (understanding), which crosses the Abyss into Chesed (mercy), which meets Geburah (severity), which resolves into Tiphareth (beauty), which splits into Netzach (nature) and Hod (intellect), which converge in Yesod (foundation), which manifests in Malkuth (kingdom). This is the cosmic order. This is how something comes from nothing. This is how the infinite becomes the finite — not by diminishing, but by differentiating. Each sephirah is the same light, seen through a different vessel.",
+    "countercurrent": {
+      "name": "The Path of Return",
+      "hebrew": "עלייה",
+      "meaning": "The ascent from Malkuth to Kether",
+      "description": "The lightning flash descends. The mystic ascends. The path of return walks the Tree in reverse — from Malkuth to Yesod to Tiphareth to Da'at to the Supernals. This is the path of contemplation, meditation, and devekut (cleaving to God). It is not the opposite of the lightning flash — it is the lightning flash experienced from within, as a being moving upstream through the current of creation. Every meditation that stills the mind walks this path. Every prayer that reaches beyond words walks this path. The 22 paths of the Major Arcana are the roads that connect the sephiroth — and walking them consciously, in sequence, is the Kabbalistic practice of pathworking."
+    }
+  },
+  "daat": {
+    "name": "Da'at",
+    "hebrew": "דעת",
+    "meaning": "Knowledge",
+    "number": 11,
+    "status": "invisible",
+    "position": "the_abyss",
+    "description": "Da'at is the eleventh sephirah that is not a sephirah. It sits in the Abyss between the Supernal Triad (Kether-Chokhmah-Binah) and the rest of the Tree. When the three Supernals are in balance — when will, wisdom, and understanding converge — Da'at appears as the knowledge of God. But this knowledge is not information. It is the direct experience of the infinite. And it is dangerous, because the human mind cannot hold it. The Abyss is called the Paroket — the veil. The High Priestess sits at this veil. She guards it. Not to keep you out, but to ensure you are ready before you cross. Da'at is also the knowledge of good and evil from the Garden of Eden — the knowledge that shattered the unity of paradise. To 'eat from the Tree of Knowledge' is to cross the Abyss, to enter the world of duality, to gain consciousness at the cost of wholeness.",
+    "tarot_correspondence": "The High Priestess guards the veil. The Tower shatters the illusion that you have crossed safely. The Judgement calls you to rise through the Abyss."
+  }
+}

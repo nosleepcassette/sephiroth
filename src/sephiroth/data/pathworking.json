@@ -1,0 +1,149 @@
+{
+  "pathworking": {
+    "description": "Pathworking is the practice of walking the Tree of Life through guided visualization. Each path is a journey between two sephiroth — two states of consciousness. The Hebrew letter is the key. The tarot card is the landscape. The astrological correspondence is the energy you carry. To pathwork a path: read the prompt, close your eyes, and walk.",
+    "method": [
+      "1. Read the path's entry below — letter, card, connects, prompt",
+      "2. Sit or lie comfortably. Close your eyes. Breathe.",
+      "3. Visualize the sephirah you are starting from. See its color, feel its quality.",
+      "4. Begin to move along the path. The letter appears before you as a gateway.",
+      "5. Walk through the landscape of the tarot card. Let the images come.",
+      "6. Do not force the visualization. Let it arise. The path will show you what you need.",
+      "7. When you reach the destination sephirah, sit there. Receive. Do not rush.",
+      "8. Return the way you came. Record what you saw."
+    ],
+    "paths": {
+      "11": {
+        "letter": "Aleph",
+        "card": "The Fool",
+        "connects": "Kether → Chokhmah",
+        "prompt": "You stand at the Crown — pure potential, the light before it becomes anything. There is no ground beneath you, only the sensation of being about to begin. The letter Aleph appears: the ox, the breath, the silent consonant that is all consonants. Step through. You are the Fool. The cliff appears. The dog barks. Do not look down. Step. The air holds you. You are not falling — you are being born. Chokhmah opens: the flash of wisdom, the lightning before it grounds. You have arrived at the first thought. What was it?"
+      },
+      "12": {
+        "letter": "Beth",
+        "card": "The Magician",
+        "connects": "Kether → Binah",
+        "prompt": "From the Crown, you descend through a house — Beth means house. The Magician stands at a table, one hand to heaven, one to earth. He shows you the four tools: wand, cup, sword, coin. 'Choose,' he says. But the trick is: you already have all four. The house of the Magician is the house of your own body — the temple where will meets matter. Walk through the door. Binah waits: the Great Mother, the sea of understanding. She receives what you bring. What are you carrying?"
+      },
+      "13": {
+        "letter": "Gimel",
+        "card": "The High Priestess",
+        "connects": "Kether → Tiphareth",
+        "prompt": "The longest path on the Tree. Kether to Tiphareth. Across the Abyss. The letter Gimel: the camel, the one who crosses the desert. You are in a desert. The sand is silver. The moon is full. Between two pillars you walk — one black, one white. The High Priestess sits at the far end, behind a veil. She holds a scroll half-open. You cannot see what is written. As you approach, she does not speak. She lifts the veil — not to let you through, but to show you that the veil exists. The knowing is not in the reading. The knowing is in the crossing. You descend to Tiphareth: the heart of the Tree, the sun at noon, the beauty that holds all contradictions. What did the veil show you?"
+      },
+      "14": {
+        "letter": "Daleth",
+        "card": "The Empress",
+        "connects": "Chokhmah → Binah",
+        "prompt": "You walk between the Father and the Mother. Wisdom to Understanding. The letter Daleth: the door. The Empress sits in a garden of wheat and wildflowers. She is the door through which creation passes from idea into form. Feel the fertility of this path — it is the path of becoming, of giving shape to inspiration. Chokhmah flashes behind you; Binah receives ahead. The Empress says: what grows in you wants to be born. Let it."
+      },
+      "15": {
+        "letter": "He",
+        "card": "The Emperor",
+        "connects": "Chokhmah → Tiphareth",
+        "prompt": "From raw wisdom to the heart of beauty. The Emperor sits on a stone throne, legs crossed in the shape of the letter He. He is structure, law, the shape that contains the energy. His path asks: what will you build with what you know? Wisdom without structure is noise. The Emperor gives you the framework. Tiphareth receives the result: a beautiful structure, a form that breathes. What wants to be built in you?"
+      },
+      "16": {
+        "letter": "Vav",
+        "card": "The Hierophant",
+        "connects": "Chokhmah → Chesed",
+        "prompt": "Vav: the nail, the hook, the connector. The Hierophant sits between two pillars, flanked by two acolytes. He is the teacher, the tradition, the transmission. This path connects raw wisdom to expansive mercy. The insight you received — how do you pass it on? How does what you know become what you give? The Hierophant says: wisdom that stays in one head is not wisdom. It is hoarding. Nail your knowing to the door. Let others read it."
+      },
+      "17": {
+        "letter": "Zayin",
+        "card": "The Lovers",
+        "connects": "Binah → Tiphareth",
+        "prompt": "Zayin: the sword, the weapon, the divided self. The Lovers stand before an angel, a tree of knowledge behind one, a tree of life behind the other. This path connects Understanding to Beauty — but it is not a gentle walk. It is a choice. The sword cuts. The Lovers ask: which tree will you eat from? Which knowing will you embody? Binah has given you understanding. Tiphareth asks you to make it beautiful — which means making it particular, making it yours, making the choice that cannot be unchosen. Who do you love? What do you choose? The sword is already in your hand."
+      },
+      "18": {
+        "letter": "Cheth",
+        "card": "The Chariot",
+        "connects": "Binah → Geburah",
+        "prompt": "Cheth: the fence, the enclosure. The Chariot thunders between Understanding and Severity. The charioteer holds the reins of two sphinxes — one black, one white. He does not drive by force but by will. This path connects the Mother to the Warrior. Understanding becomes judgment. The enclosure becomes the arena. What understanding do you carry that needs the courage of Geburah to enforce? The Chariot says: knowing what is right is not enough. You must move. The fence must become a vehicle."
+      },
+      "19": {
+        "letter": "Teth",
+        "card": "Strength",
+        "connects": "Chesed → Geburah",
+        "prompt": "Teth: the snake, the coiled force. The horizontal path across the Tree — Mercy meets Severity directly. A woman opens a lion's mouth with bare hands. She is not fighting the lion. She is loving it into submission. This is the path where your capacity for mercy (Chesed) meets your capacity for severity (Geburah) and neither wins. The snake coils. The lion breathes. Strength is not the victory of one over the other. Strength is the ability to hold both without flinching. Where in your life are you called to hold this tension?"
+      },
+      "20": {
+        "letter": "Yod",
+        "card": "The Hermit",
+        "connects": "Chesed → Tiphareth",
+        "prompt": "Yod: the hand, the seed, the smallest letter that contains all others. The Hermit stands on a mountain, holding a lantern. He walks from Mercy to Beauty — from the expansive love of Chesed to the integrated heart of Tiphareth. This path is the withdrawal that is not abandonment. The Hermit goes up so he can see further. He lights the lantern so others can find the path. What must you withdraw from in order to see more clearly? What mercy needs the discipline of solitude to become wisdom?"
+      },
+      "21": {
+        "letter": "Kaph",
+        "card": "Wheel of Fortune",
+        "connects": "Geburah → Chesed",
+        "prompt": "Kaph: the palm, the grasping hand. The wheel turns from Severity back to Mercy. What Geburah took, Chesed returns. What judgment confined, fortune releases. This is the horizontal path on the other side — the return journey. The Wheel says: nothing stays severe forever. Nothing stays merciful forever. The hand opens and closes. You cannot grasp the turning, but you can ride it. What severity in your life is ready to become mercy? What has been held tight that is ready to be released?"
+      },
+      "22": {
+        "letter": "Lamed",
+        "card": "Justice",
+        "connects": "Geburah → Tiphareth",
+        "prompt": "Lamed: the ox-goad, the teaching that prods. Justice sits between Severity and Beauty. The sword in one hand, the scales in the other. This path demands: is your severity just? Is your mercy earned? Lamed pushes you toward balance — not the false balance of compromise, but the true balance of Tiphareth, where every weight is accurately measured. What in your life is out of scale? What judgment needs to be recalibrated?"
+      },
+      "23": {
+        "letter": "Mem",
+        "card": "The Hanged Man",
+        "connects": "Geburah → Hod",
+        "prompt": "Mem: water, the mother letter. The Hanged Man hangs from one foot, his face serene. He is suspended between Severity and Splendor — between the force that cuts and the intelligence that names. This path requires surrender. Not giving up — giving over. The water flows down. You must let it. What judgment are you hanging onto that needs to be inverted? The Hanged Man says: the answer is not in the right side up. Look from below."
+      },
+      "24": {
+        "letter": "Nun",
+        "card": "Death",
+        "connects": "Tiphareth → Netzach",
+        "prompt": "Nun: the fish, the dweller in the deep. Death rides from the heart of the Tree to the realm of nature and desire. This is not ending — this is transformation. The fish swims in the deep water of change. Tiphareth's beauty must die to its current form to be reborn as Netzach's vital force. What beauty in your life is ready to transform? What needs to die so that desire can live? The skeletal horseman does not come to destroy. He comes to clear the field for the next season."
+      },
+      "25": {
+        "letter": "Samekh",
+        "card": "Temperance",
+        "connects": "Tiphareth → Yesod",
+        "prompt": "Samekh: the prop, the support. Temperance pours water between two cups — one foot in the pool, one on land. This path connects the conscious center (Tiphareth) to the subconscious foundation (Yesod). The angel pours steadily. The mixing is the work. This is the path of integration: taking the raw material of your conscious life and allowing it to percolate into the dream-world, where it becomes the substance of your imagination. What are you pouring? What is being mixed? The angel says: the blending is the art. The result is not a dilution but a new compound."
+      },
+      "26": {
+        "letter": "Ayin",
+        "card": "The Devil",
+        "connects": "Tiphareth → Hod",
+        "prompt": "Ayin: the eye, the fountain. The Devil sits on a throne, two figures chained at his feet. But the chains are loose. This path connects the heart (Tiphareth) to the intellect (Hod) through the domain of attachment. What chains you is not external. The eye sees what it wants to see. The fountain pours what it has been filled with. The Devil says: your attachments ARE your intelligence. What you are chained to IS what you know most intimately. The question is not how to escape the chains. The question is: are you choosing what chains you? Or have you forgotten that you can?"
+      },
+      "27": {
+        "letter": "Pe",
+        "card": "The Tower",
+        "connects": "Netzach → Hod",
+        "prompt": "Pe: the mouth, speech, the opening. Lightning strikes the Tower. The crown falls. Figures tumble from the windows. This is the horizontal path at the base of the Tree — nature (Netzach) and intellect (Hod) in violent dialogue. The Tower says: the structure you built between your desires and your thoughts is inadequate. The lightning did not come from outside. It came from the tension between what you want and what you think you should want. What structure in your life is ready to fall? The mouth opens. What truth does it speak when the walls collapse?"
+      },
+      "28": {
+        "letter": "Tzaddi",
+        "card": "The Star",
+        "connects": "Netzach → Yesod",
+        "prompt": "Tzaddi: the fishhook, the attachment that draws from the deep. The Star kneels at the water's edge, pouring from two jugs — one to the land, one to the pool. Above her, eight stars shine in the darkness. This path connects desire and nature (Netzach) to the imaginal realm (Yesod). It is the path of inspiration — the fishhook that draws beauty from the depths and offers it to the dream-world. What inspiration is pulling at you from below the surface? The Star says: you do not create the image. You draw it up. You receive it. You pour it out. It is not yours. It moves through you."
+      },
+      "29": {
+        "letter": "Qoph",
+        "card": "The Moon",
+        "connects": "Netzach → Hod",
+        "prompt": "Qoph: the back of the head, the hidden side. The Moon illuminates a landscape of crustaceans and howling dogs. A path winds between two towers into the mountains. This path connects the emotional force of Netzach to the intellectual structure of Hod through the realm of the unconscious. The moonlight is reflected, not direct. What you see is not what is there — it is what is illuminated by a light that is not its own. This is the path of dreams, projections, and the things you sense without being able to name. What is howling in you that you can't quite hear? What is crawling from the deep that you can't quite see?"
+      },
+      "30": {
+        "letter": "Resh",
+        "card": "The Sun",
+        "connects": "Hod → Yesod",
+        "prompt": "Resh: the head, the beginning, the face. The Sun blazes. Two children dance in a walled garden. Sunflowers line the wall. This path connects intellect and structure (Hod) to the imaginal foundation (Yesod) through the clarity of solar consciousness. The Sun says: what you have thought through, you can now imagine. What you have structured, you can now dream. The children dance because the work is done — not forever, but for now. The head meets the heart meets the dream. What thought of yours is ready to become a living image?"
+      },
+      "31": {
+        "letter": "Shin",
+        "card": "Judgement",
+        "connects": "Yesod → Malkuth",
+        "prompt": "Shin: the tooth, the fire, the three-pronged flame. The angel blows the trumpet. The dead rise. This path connects the imaginal realm (Yesod) to the material world (Malkuth) through the fire of awakening. This is the path of incarnation — the dream taking body, the image becoming action, the vision becoming matter. The fire of Shin burns between the spiritual and the physical. What is calling you to manifest? What dream is demanding to be born into the world? The angel says: rise. Not because you are worthy. Because you are called."
+      },
+      "32": {
+        "letter": "Tav",
+        "card": "The World",
+        "connects": "Yesod → Malkuth",
+        "prompt": "Tav: the cross, the seal, the mark of completion. The dancer moves within a wreath. The four creatures watch from the corners. This is the final path — from the dream-world (Yesod) to the kingdom (Malkuth). But it is not the same Malkuth you left. You have walked the Tree. You have seen the sephiroth. You have worn the paths. The World dancer is you, moving within the circle of your own completion. The cross you bear is the cross of incarnation — the willingness to be here, fully, in the body, in the material, in the world that needs your repair. Tav is the seal on the covenant. You are here. You are part of the tikkun. What will you mend?"
+      }
+    }
+  }
+}

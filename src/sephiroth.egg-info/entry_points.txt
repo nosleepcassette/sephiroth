@@ -1,0 +1,3 @@
+[console_scripts]
+sefirot = sephiroth.cli:main
+sephiroth = sephiroth.cli:main
