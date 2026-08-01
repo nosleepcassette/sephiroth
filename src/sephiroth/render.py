@@ -7,7 +7,7 @@ from pathlib import Path as _PathLib
 
 from .tree import (
     SEPHIROTH, PATHS, TAROT_MAPPING, Sephirah, Path,
-    get_reference_art, paths_for_sephirah,
+    get_reference_art, has_reference_art, paths_for_sephirah,
 )
 
 # Card art from decompiled augury deck
@@ -45,18 +45,17 @@ def render_tree_paths() -> str:
 
 
 def render_tree_cards() -> str:
-    """Render the Tree with tarot card names on paths.
-    
-    This is a programmatic overlay on the base tree — we annotate
-    the path lines with card names since the path-numbered template
-    exists as a reference.
-    """
+    """Render the Tree with tarot card names on paths."""
+    if has_reference_art("treeoflife-cards"):
+        return get_reference_art("treeoflife-cards")
+    return render_tree_cards_generated()
+
+
+def render_tree_cards_generated() -> str:
+    """Generate a card overlay from the path template."""
     base = render_tree_paths()
-    # Replace path numbers with card abbreviations
     for path in PATHS:
-        # Path numbers appear as (NN) in the template
         old = f"({path.path_number})"
-        # Abbreviate card name for fitting in the diagram
         card_short = _abbreviate_card(path.card)
         base = base.replace(old, card_short, 1)
     return base
@@ -64,6 +63,13 @@ def render_tree_cards() -> str:
 
 def render_tree_letters() -> str:
     """Render the Tree with Hebrew letters on paths."""
+    if has_reference_art("treeoflife-letters"):
+        return get_reference_art("treeoflife-letters")
+    return render_tree_letters_generated()
+
+
+def render_tree_letters_generated() -> str:
+    """Generate a Hebrew-letter overlay from the path template."""
     base = render_tree_paths()
     for path in PATHS:
         old = f"({path.path_number})"

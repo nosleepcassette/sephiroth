@@ -4,6 +4,15 @@ A standalone CLI/TUI tool for studying the Tree of Life — the Kabbalistic stru
 
 **Also invoked as** `sefirot` — the transliterated Hebrew plural. Both commands are identical.
 
+## screenshots
+
+| | |
+|---|---|
+| ![Tree of Life](docs/screenshots/tree.png) `sefirot` | ![Tarot overlay](docs/screenshots/cards.png) `sefirot --cards` |
+| ![Sephirah detail](docs/screenshots/sephirah.png) `sefirot sephirah tiphareth` | ![Correspondences](docs/screenshots/correspondences.png) `sefirot correspondences geburah` |
+
+All four are real terminal captures of the actual program, not mockups.
+
 ## what it is
 
 sephiroth is a Kabbalah teaching engine, not just a reference. It contains:
@@ -16,6 +25,19 @@ sephiroth is a Kabbalah teaching engine, not just a reference. It contains:
 - **Natal chart overlay** — maps astrological placements to Tree paths, showing which paths are most activated in your chart
 - **Tarot integration** — each of the 22 paths corresponds to a Major Arcana card, with cross-references to deep dive materials in `~/readings/teach/`
 - **Card art** — ASCII tarot card art from the augury deck, integrated into path detail views
+
+## current status
+
+The current working surface is a Python CLI/TUI package with:
+
+- `sefirot` and `sephiroth` console commands
+- base, path-number, card, letter, and art tree render modes
+- standalone editable tree templates in `ref/` for manual render cleanup
+- `uv` project workflow via `uv sync`, `uv run`, and `uv build`
+- Textual TUI navigation with per-sephirah token highlighting
+- bundled JSON data for sephiroth, paths, lessons, letters, correspondences, and pathworking
+
+Some roadmap items are partially scoped but not fully implemented yet: arbitrary natal profile computation, SVG export, transit overlays, and the future `tree` subcommand shape described in the build spec.
 
 ## what it is NOT
 
@@ -31,7 +53,15 @@ cd ~/dev/sephiroth
 pip install -e .
 ```
 
-Requires Python 3.11+, Rich, and Textual. All available via pip.
+Or with uv:
+
+```bash
+cd ~/dev/sephiroth
+uv sync
+uv run sefirot
+```
+
+Requires Python 3.11+, Rich, and Textual.
 
 ## usage
 
@@ -43,7 +73,8 @@ sefirot --cards                  # tarot cards on the paths
 sefirot --letters                # Hebrew letters on the paths
 sefirot --paths                  # path numbers on the lines
 sefirot --natal                  # your natal chart mapped to the Tree
-sefirot --natal sarah            # someone else's chart (from ~/.hermes/astrolog/)
+sefirot natal                    # same natal teaching command, defaulting to maps
+sefirot natal sarah              # profile lookup hook; natal computation is planned
 ```
 
 ### looking things up
@@ -121,6 +152,26 @@ sefirot walk                     # launch the interactive Tree explorer
 
 Navigate sephiroth with arrow keys, select with Enter, toggle lessons with `l`, start pathworking with `p`, overlay natal data with `n`.
 
+## rendering templates
+
+The base tree art is hand-formatted and should be treated as source art, not as disposable generated output.
+
+| Template | Purpose |
+|----------|---------|
+| `ref/treeoflife.txt` | canonical base tree |
+| `ref/treeoflife-paths.txt` | editable path-number overlay |
+| `ref/treeoflife-cards.txt` | editable tarot-card overlay |
+| `ref/treeoflife-letters.txt` | editable Hebrew-letter overlay |
+| `src/sephiroth/ref/*.txt` | packaged mirror used after install |
+
+`tools/export_tree_renders.py` can regenerate the card/letter overlay starting points and mirror refs into the package:
+
+```bash
+PYTHONPATH=src python tools/export_tree_renders.py --force
+```
+
+Manual cleanup should happen in `ref/` first. The package mirror can then be refreshed with the exporter before building.
+
 ## the data layer
 
 All teaching content lives in JSON files under `src/sephiroth/data/`:
@@ -149,24 +200,49 @@ The Tree of Life is also a natural indexing structure for the atlas itself — t
 
 ## roadmap
 
-### v0.4 (current) — Curriculum + TUI
-- 12-lesson curriculum engine with progress tracking
-- Interactive TUI with Textual (sefirot walk)
-- Correspondences browser
-- Expanded natal integration (any profile from ~/.hermes/astrolog/)
+### near-term cleanup
+- Remove generated artifacts from version control (`.DS_Store`, `__pycache__`, `.egg-info`)
+- Add snapshot tests for tree render width/height and overlay drift
+- Fix path graph duplicates and align `paths.json`, `tarot_mapping.json`, render templates, and the build spec
+- Add tolerant lookup aliases (`high-priestess`, `hp`, roman numerals, card numbers, Hebrew letters)
+- Add a `tree` command alias for the spec-style interface while preserving top-level flags
 
-### v0.5 — Deep Data + Natal as Teaching
-- Partzufim (the five faces of God)
-- 10x5 worlds matrix (each sephirah in each world)
-- Natal data woven INTO curriculum lessons as contextual teaching
-- Path traversal in TUI (move between connected sephiroth)
+### v0.5 — TUI + render polish
+- Coordinate-aware highlighting for entire individual sephirah boxes
+- Highlight the currently selected path while browsing connected paths
+- Mode history stack for predictable Escape behavior
+- Standalone astrology overlay template
+- Better lesson/correspondence/pathworking layouts inside `sefirot walk`
 
-### v0.6 — Integration + Polish
-- Transit-based path highlighting (current planetary positions → active paths)
-- mapsOS integration (current STATE/BODY/SPIRIT → sephirah emphasis)
-- I Ching hexagram correspondences
+### v0.6 — Natal as teaching
+- Load arbitrary profiles from `~/.hermes/astrolog/`
+- Compute or import natal placements instead of relying only on precomputed maps data
+- Weave natal activations into curriculum lessons
+- Show activated, sleeping, repeated, and transiting paths in CLI and TUI
+
+### v0.7 — Export + atlas integration
+- SVG export with labels, colors, overlays, and natal highlights
+- Markdown/JSON export for notes and atlas ingestion
+- Optional PNG export from SVG
+- mapsOS/current-state overlay hooks
+
+### desirable features
+- Bookmark sephiroth, paths, lessons, and correspondence tables
+- Personal notes and reflection journal per lesson/path
+- Spaced repetition prompts for letters, paths, and correspondences
+- Daily pathworking mode with recent-history tracking
+- Search filters by planet, sign, element, pillar, triad, world, tarot card, and Hebrew letter class
+- Side-by-side overlay comparison: cards vs letters vs astrology vs natal
 - Hermetic/Crowleyan overlay toggle
-- SVG export
+- I Ching and hexagram correspondences
+- Transit-based path highlighting
+- Lightweight web/SVG gallery for exported trees
+
+### deeper data
+- Partzufim (the five faces of God)
+- 10x5 worlds matrix (each sephirah in each of the five worlds)
+- Relationship metadata between paths: complements, oppositions, shared letters/planets/elements
+- Expanded traditional and modern correspondence layers
 
 ## naming
 

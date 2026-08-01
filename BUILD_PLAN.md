@@ -20,13 +20,34 @@
 - [ ] `sefirot correspondences <sephirah>` — full 777-style correspondence table
 
 ### TUI (Textual)
-- [ ] `sefirot walk` — interactive TUI
-- [ ] Left panel: ASCII tree (navigable)
-- [ ] Right panel: detail view (sephirah/path/lesson depending on context)
-- [ ] Bottom bar: controls (arrows=navigate, enter=select, q=quit, l=lesson, p=pathwork)
-- [ ] Sephirah selection shows: description, correspondences, connected paths, natal activations
-- [ ] Path selection shows: letter, card, astrology, pathworking prompt option
-- [ ] Lesson mode: right panel becomes lesson reader, arrow keys page through lesson sections
+- [x] `sefirot walk` — interactive TUI
+- [x] Left panel: ASCII tree (navigable, with highlighting)
+- [x] Per-sephirah token highlighting in shared rows (Chokhmah/Binah, Chesed/Geburah, Hod/Netzach no longer highlight as one row)
+- [x] Right panel: detail view (sephirah/path/lesson/letter/correspondences depending on context)
+- [x] Status bar: current mode, tree display mode, key hints
+- [x] Sephirah selection shows: description, correspondences summary, connected paths, natal activations
+- [x] Path selection shows: letter, card, astrology, pathworking prompt option, deep dive status
+- [x] Lesson mode: navigate 12-lesson curriculum, page through teaching
+- [x] Hebrew letter browser: all 22 letters with shape, Sefer Yetzirah, teaching
+- [x] Correspondence browser: full Liber 777 tables for sephiroth and paths
+- [x] Pathworking mode: full guided meditation in TUI
+- [x] Natal overlay: toggle with N key
+- [x] Tree display cycling: base/cards/letters/paths (T key)
+- [x] Help screen (? key)
+
+### Tree Rendering Preservation
+- [x] Treat `ref/treeoflife.txt` as immutable source art; do not generate overlays by mutating the hand-formatted base tree
+- [x] Keep each render mode in a standalone editable template: `treeoflife-paths.txt`, `treeoflife-cards.txt`, `treeoflife-letters.txt`, and optional `treeoflife-astrology.txt`
+- [x] Update `render_tree_cards()` and `render_tree_letters()` to prefer standalone ref files when present, with generated fallback only for development
+- [x] Add a `tools/export_tree_renders.py` helper to dump current generated overlays into `ref/` for manual cleanup/re-integration
+- [ ] Add snapshot/smoke tests that compare tree render width/height and catch accidental formatting drift
+- [x] Package `ref/*.txt` correctly so installed `sephiroth` keeps the same tree art outside the repo checkout
+
+### Project Tooling
+- [x] Add uv project lockfile and Python version pin
+- [x] Add dev dependency group for test tooling
+- [x] Add generated-artifact ignores for `.venv`, build outputs, egg-info, pycache, and `.DS_Store`
+- [x] Verify `uv run sefirot` and `uv build`
 
 ## v0.5 — Deep Data + Natal as Teaching
 
@@ -46,6 +67,9 @@
 - [ ] Path traversal in TUI: move between connected sephiroth, see the path between them
 - [ ] Natal overlay toggle in TUI (press N to show/hide natal highlights)
 - [ ] Correspondence browser in TUI detail panel
+- [ ] Coordinate-aware box highlighting for whole individual sephirah boxes once standalone tree templates are stabilized
+- [ ] Mode history stack for predictable Escape behavior across path, letter, correspondences, natal, and help views
+- [ ] Show selected path on the tree while browsing connected paths
 
 ## v0.6 — Polish + Integration
 

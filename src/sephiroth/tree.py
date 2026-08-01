@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
 DATA_DIR = Path(__file__).parent / "data"
-REF_DIR = Path(__file__).parent.parent.parent / "ref"
+PACKAGE_REF_DIR = Path(__file__).parent / "ref"
+REPO_REF_DIR = Path(__file__).parent.parent.parent / "ref"
+REF_DIR = REPO_REF_DIR
+REF_DIRS = (REPO_REF_DIR, PACKAGE_REF_DIR)
 
 
 @dataclass(slots=True)
@@ -151,7 +154,21 @@ def paths_for_sephirah(number: int) -> list[Path]:
 
 def get_reference_art(name: str = "treeoflife") -> str:
     """Load a reference ASCII art file."""
-    path = REF_DIR / f"{name}.txt"
+    path = get_reference_art_path(name)
     if path.exists():
         return path.read_text()
     return f"(reference art '{name}' not found)"
+
+
+def get_reference_art_path(name: str = "treeoflife") -> Path:
+    """Find a reference art file, preferring repo-local editable refs."""
+    for ref_dir in REF_DIRS:
+        path = ref_dir / f"{name}.txt"
+        if path.exists():
+            return path
+    return REF_DIRS[0] / f"{name}.txt"
+
+
+def has_reference_art(name: str = "treeoflife") -> bool:
+    """Return whether a reference art file exists in any supported ref dir."""
+    return get_reference_art_path(name).exists()

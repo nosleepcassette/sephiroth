@@ -71,22 +71,28 @@ NOTE: Path numbering follows the Golden Dawn convention (11-32), not the simpler
 ```
 sephiroth/
 ├── pyproject.toml
+├── uv.lock
+├── ref/
+│   ├── treeoflife.txt          # canonical hand-formatted base tree
+│   ├── treeoflife-paths.txt    # editable path-number overlay
+│   ├── treeoflife-cards.txt    # editable tarot-card overlay
+│   └── treeoflife-letters.txt  # editable Hebrew-letter overlay
+├── tools/
+│   └── export_tree_renders.py  # regenerates overlay starts + package mirror
 ├── src/
 │   └── sephiroth/
 │       ├── __init__.py
 │       ├── cli.py           # Click/Typer CLI entry point
 │       ├── tree.py           # Tree of Life data model
-│       ├── sephiroth.py      # Sephirah data and queries
-│       ├── paths.py          # Path data and queries
 │       ├── render.py         # Tree rendering (ASCII + Unicode + SVG)
 │       ├── natal.py          # Optional natal chart overlay
-│       └── cards.py          # Cross-reference to ~/readings/teach/ deep dives
-├── data/
-│   ├── sephiroth.json        # Full sephiroth data
-│   ├── paths.json            # Full path data with all correspondences
-│   └── tarot_mapping.json    # Tarot card ↔ path ↔ letter ↔ astrology map
+│       ├── tui.py            # Textual TUI
+│       ├── data/             # bundled teaching JSON
+│       └── ref/              # packaged mirror of ref/*.txt
 └── README.md
 ```
+
+Current implementation note: the source-of-truth editable art lives in top-level `ref/`; `src/sephiroth/ref/` exists so wheel installs preserve the same terminal art outside the repo checkout. Runtime loading should prefer top-level refs during development and package refs after install.
 
 ## CLI Interface
 
@@ -185,11 +191,19 @@ The primary render (`ref/treeoflife.txt`) looks like this:
 
 1. **Base (default):** The clean `treeoflife.txt` template. Unicode box-drawing with Hebrew. Works in any modern terminal. This is what `sephiroth tree` prints.
 2. **Paths overlay:** `treeoflife-paths.txt` template — path numbers (11-32) labeled on connecting lines. `sephiroth tree --paths`.
-3. **Cards overlay:** Path numbers replaced with tarot card names/numbers. `sephiroth tree --cards`.
-4. **Letters overlay:** Hebrew letters on paths. `sephiroth tree --letters`.
+3. **Cards overlay:** `treeoflife-cards.txt` template — tarot abbreviations placed by hand so the base art is not mutated. `sephiroth --cards`.
+4. **Letters overlay:** `treeoflife-letters.txt` template — Hebrew letters placed by hand. `sephiroth --letters`.
 5. **Rich mode:** If `rich` library is available, use it for colored sephiroth (traditional colors), highlighted paths, and interactive selection. Color the three pillars differently (Left=dark blue, Middle=gold, Right=red).
 6. **Splash/art mode:** `sephiroth tree --art` prints one of the hi-res ASCII art illustrations from `ref/treeoflife-hires*.txt`. For onboarding or aesthetic purposes.
 7. **SVG export:** Generate a proper SVG with the traditional Tree geometry, labels, and path overlays. `sephiroth tree --svg > tree.svg`.
+
+### Rendering Preservation Rules
+
+- Never derive overlays by modifying `treeoflife.txt` in place.
+- Keep generated overlays as starting points only; final alignment belongs in standalone files under `ref/`.
+- `render_tree_cards()` and `render_tree_letters()` should prefer standalone templates and only fall back to generated replacement when templates are absent.
+- Run `tools/export_tree_renders.py` when new overlay modes need starter files or when package refs need refreshing.
+- Add snapshot tests before changing tree art: compare line count, maximum width, and exact template output for base/path/card/letter modes.
 
 ### SVG Coordinates
 
@@ -246,6 +260,56 @@ This creates a "natal tree" — a map of which paths are most activated in a per
 - Death path (Scorpio Pluto) — the transformer
 
 This is the bridge between Kabbalah study and personal divination work.
+
+## Upgrade Scope
+
+### Stability and Hygiene
+
+- Remove generated artifacts from version control and rely on `.gitignore`.
+- Keep `uv.lock` current and verify `uv run sefirot --help` plus `uv build`.
+- Add focused tests for JSON loading, cross-file path consistency, CLI smoke behavior, and render template drift.
+- Align `pyproject.toml`, `__version__`, README, and build spec whenever version or command shape changes.
+
+### Data Model Corrections
+
+- Reconcile duplicate path connections in `paths.json` and `tarot_mapping.json`.
+- Add explicit slugs and aliases for sephiroth, paths, letters, and cards.
+- Treat path direction, path geometry, and display labels as separate fields so textual render decisions do not corrupt graph truth.
+- Add validation tooling for 10 sephiroth, 22 paths, all correspondence entries, all pathworking prompts, and all letter records.
+
+### CLI and Lookup QOL
+
+- Add a `tree` command alias matching the spec while preserving current top-level flags.
+- Accept slugged and abbreviated card lookups: `high-priestess`, `hp`, `ii`, `2`, `gimel`, `ג`.
+- Make `study --lesson N` view-only or add an explicit `--start`/`--set-current` state-changing command.
+- Add `profiles`, `natal --list`, and clearer messages when natal computation is unavailable.
+
+### TUI Upgrades
+
+- Move from token-level highlighting to coordinate-aware per-box highlighting.
+- Highlight selected paths while browsing connected paths.
+- Add path traversal: Enter on a path can move to the other sephirah, not only open pathworking.
+- Replace single `_prev_mode` state with a mode stack.
+- Improve correspondence, letter, and lesson views with paging/sections instead of long scroll-only panes.
+
+### Export and Integration
+
+- Add SVG export first, then optional PNG export.
+- Export selected sephirah/path/natal views as Markdown and JSON.
+- Provide atlas/cartographer-friendly output with stable IDs and back-links.
+- Add mapsOS/current-state overlays as a separate optional layer.
+
+## Desirable Features
+
+- Daily pathworking mode with streak/history tracking.
+- Bookmarks and personal notes per sephirah, path, lesson, and letter.
+- Spaced repetition drills for letters, tarot correspondences, planets, signs, and path numbers.
+- Filtered search by planet, sign, element, pillar, triad, world, tarot card, and Hebrew letter class.
+- Side-by-side comparison of base/cards/letters/astrology/natal overlays.
+- Transit-based path highlighting.
+- Hermetic/Crowleyan overlay toggle.
+- I Ching hexagram correspondences.
+- Lightweight generated gallery for exported SVG trees.
 
 ## Cross-References
 
@@ -310,8 +374,9 @@ When displaying a path with its tarot card, include the ASCII art from augury's 
 ## Dependencies
 
 - Python 3.11+
-- click or typer (CLI)
-- rich (TUI, optional but recommended)
+- uv for local workflow and lockfile management
+- click (CLI)
+- rich and textual (terminal rendering and TUI)
 - Pillow (SVG → PNG export, optional)
 - No external Hebrew font required (Unicode fallback; SVG can embed paths)
 
