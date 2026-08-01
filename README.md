@@ -4,14 +4,9 @@ A standalone CLI/TUI tool for studying the Tree of Life — the Kabbalistic stru
 
 **Also invoked as** `sefirot` — the transliterated Hebrew plural. Both commands are identical.
 
-## screenshots
+## demo
 
-| | |
-|---|---|
-| ![Tree of Life](docs/screenshots/tree.png) `sefirot` | ![Tarot overlay](docs/screenshots/cards.png) `sefirot --cards` |
-| ![Sephirah detail](docs/screenshots/sephirah.png) `sefirot sephirah tiphareth` | ![Correspondences](docs/screenshots/correspondences.png) `sefirot correspondences geburah` |
-
-All four are real terminal captures of the actual program, not mockups.
+[`docs/demo.mp4`](docs/demo.mp4)
 
 ## what it is
 
