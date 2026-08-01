@@ -1,64 +1,69 @@
 # sephiroth
 
-A standalone CLI/TUI tool for studying the Tree of Life — the Kabbalistic structure of reality. Walk the ten sephiroth and twenty-two paths. Cross-reference tarot cards, Hebrew letters, astrological correspondences, and Liber 777 attributions. Learn Kabbalah from zero to Ein Sof. Map your natal chart onto the Tree. Walk the paths with your eyes closed.
+A CLI/TUI tool for studying the Tree of Life, the Kabbalistic structure of reality. Ten sephiroth, twenty-two paths, cross-referenced against tarot cards, Hebrew letters, astrology, and Liber 777 correspondences, plus a 12-lesson curriculum from "Where You Are" to "Walking the Paths."
 
-**Also invoked as** `sefirot` — the transliterated Hebrew plural. Both commands are identical.
+**Also invoked as** `sefirot` (the transliterated Hebrew plural). Both commands run the same tool.
 
 ## demo
 
-[`docs/demo.mp4`](docs/demo.mp4)
+![sephiroth demo](docs/demo.gif)
+
+Sped-up capture of the actual program. Full-length version: [`docs/demo.mp4`](docs/demo.mp4)
+
+## quick start
+
+```bash
+cd ~/dev/sephiroth
+pip install -e .        # or: uv sync && uv run sefirot
+sefirot walk
+```
+
+`sefirot walk` opens the interactive Tree explorer, which is the main way to use this tool: arrow keys to move between sephiroth, Enter to select, `l` for lessons, `p` for pathworking, `n` to overlay natal data. The CLI subcommands documented below cover the same ground for scripting, one-off lookups, or piping output elsewhere.
+
+Requires Python 3.11+, Rich, and Textual.
 
 ## what it is
 
-sephiroth is a Kabbalah teaching engine, not just a reference. It contains:
+sephiroth is a Kabbalah teaching engine, not a lookup table. It contains:
 
-- **12-lesson structured curriculum** — from "Where You Are" (Malkuth) to "Walking the Paths" (the 22 gateways), each lesson with teaching prose, connections to prior material, concrete practice exercises, and open reflection questions
-- **Full Kabbalistic cosmology** — Ein Sof, Tzimtzum, Shevirat Ha-Kelim, Tikkun Olam, the Five Worlds, the Three Pillars, the Three Triads, the Lightning Flash, Da'at
-- **Liber 777 correspondences** — every sephirah and path has: divine name, archangel, angelic order, chakra, body part, metal, gemstone, perfume, plant, animal, mythical image, color
-- **Hebrew letter teachings** — all 22 letters with Sefer Yetzirah classification (3 mother, 7 double, 12 simple), gematria values, shape descriptions, cosmic functions, and mystical significance
-- **22 pathworking meditations** — guided visualization prompts for walking each path of the Tree
-- **Natal chart overlay** — maps astrological placements to Tree paths, showing which paths are most activated in your chart
-- **Tarot integration** — each of the 22 paths corresponds to a Major Arcana card, with cross-references to deep dive materials in `~/readings/teach/`
-- **Card art** — ASCII tarot card art from the augury deck, integrated into path detail views
+- **12-lesson structured curriculum**, from "Where You Are" (Malkuth) to "Walking the Paths" (the 22 gateways). Each lesson has teaching prose, connections to prior material, practice exercises, and reflection questions.
+- **Full Kabbalistic cosmology**: Ein Sof, Tzimtzum, Shevirat Ha-Kelim, Tikkun Olam, the Five Worlds, the Three Pillars, the Three Triads, the Lightning Flash, Da'at.
+- **Liber 777 correspondences**: every sephirah and path carries a divine name, archangel, angelic order, chakra, body part, metal, gemstone, perfume, plant, animal, mythical image, and color.
+- **Hebrew letter teachings**: all 22 letters with Sefer Yetzirah classification (3 mother, 7 double, 12 simple), gematria values, shape descriptions, and cosmic functions.
+- **22 pathworking meditations**: guided visualizations for walking each path of the Tree.
+- **Natal chart overlay**: maps astrological placements onto Tree paths, showing which paths are most activated in a given chart.
+- **Tarot integration**: each of the 22 paths corresponds to a Major Arcana card, with cross-references to deep-dive material in `~/readings/teach/`.
+- **Card art**: ASCII tarot card art integrated into path detail views.
 
 ## current status
 
-The current working surface is a Python CLI/TUI package with:
+The working surface is a Python CLI/TUI package with:
 
 - `sefirot` and `sephiroth` console commands
 - base, path-number, card, letter, and art tree render modes
-- standalone editable tree templates in `ref/` for manual render cleanup
+- editable tree templates in `ref/` for manual render cleanup
 - `uv` project workflow via `uv sync`, `uv run`, and `uv build`
 - Textual TUI navigation with per-sephirah token highlighting
 - bundled JSON data for sephiroth, paths, lessons, letters, correspondences, and pathworking
 
-Some roadmap items are partially scoped but not fully implemented yet: arbitrary natal profile computation, SVG export, transit overlays, and the future `tree` subcommand shape described in the build spec.
+Some roadmap items are scoped but not yet built: arbitrary natal profile computation, SVG export, transit overlays, and the `tree` subcommand shape described in the build spec.
 
 ## what it is NOT
 
 - NOT part of augury (no readings, no divination, no spreads)
 - NOT a gematria calculator (yet)
 - NOT a Hebrew text analyzer
-- NOT religion — this is a study tool for a mystical tradition, not a devotional practice
-
-## install
-
-```bash
-cd ~/dev/sephiroth
-pip install -e .
-```
-
-Or with uv:
-
-```bash
-cd ~/dev/sephiroth
-uv sync
-uv run sefirot
-```
-
-Requires Python 3.11+, Rich, and Textual.
+- NOT religion: a study tool for a mystical tradition, not a devotional practice
 
 ## usage
+
+### interactive TUI
+
+```bash
+sefirot walk                     # launch the interactive Tree explorer
+```
+
+Navigate sephiroth with arrow keys, select with Enter, toggle lessons with `l`, start pathworking with `p`, overlay natal data with `n`.
 
 ### the tree
 
@@ -67,9 +72,9 @@ sefirot                          # show the Tree of Life
 sefirot --cards                  # tarot cards on the paths
 sefirot --letters                # Hebrew letters on the paths
 sefirot --paths                  # path numbers on the lines
-sefirot --natal                  # your natal chart mapped to the Tree
-sefirot natal                    # same natal teaching command, defaulting to maps
-sefirot natal sarah              # profile lookup hook; natal computation is planned
+sefirot --natal                  # natal chart mapped to the Tree
+sefirot natal                    # same natal teaching command, using the default profile
+sefirot natal <name>             # look up a different saved profile (natal computation itself is still on the roadmap)
 ```
 
 ### looking things up
@@ -88,13 +93,13 @@ sefirot dive "the fool" --personal # open the personal dive
 ```bash
 sefirot learn                    # overview of all Kabbalistic concepts
 sefirot learn ein-sof            # the Infinite before creation
-sefirot learn tzimtzum           # the divine contraction — the first act of love
+sefirot learn tzimtzum           # the divine contraction
 sefirot learn shevirah           # the breaking of the vessels
 sefirot learn tikkun             # repair of the world
 sefirot learn worlds             # the Five Worlds — Adam Kadmon through Assiyah
 sefirot learn pillars            # the Three Pillars — Severity, Balance, Mercy
 sefirot learn triads             # the Three Triads — Supernal, Ethical, Astral
-sefirot learn lightning          # the Lightning Flash + the Path of Return
+sefirot learn lightning          # the Lightning Flash and the Path of Return
 sefirot learn daat               # the invisible sephirah in the Abyss
 ```
 
@@ -106,30 +111,30 @@ sefirot study --lesson 3         # jump to a specific lesson
 sefirot study --reset            # start over
 ```
 
-The curriculum teaches Kabbalah as a narrative, not a menu:
+The curriculum is sequenced as a narrative, not a menu:
 
-1. **Where You Are** — Malkuth, Assiyah, the material world, the sparks are hidden HERE
+1. **Where You Are** — Malkuth, Assiyah, the material world
 2. **The Problem** — Shevirat Ha-Kelim, why the world feels broken
 3. **The Origin** — Ein Sof, the Infinite before everything
-4. **The Contraction** — Tzimtzum, the first act of love
+4. **The Contraction** — Tzimtzum
 5. **The Emanation** — the Lightning Flash, the ten vessels
 6. **The Crown** — Kether, Chokhmah, Binah, the Supernal Triad
 7. **The Heart** — Chesed, Geburah, Tiphareth, mercy meets severity
 8. **The Foundation** — Netzach, Hod, Yesod, desire and form and dream
 9. **The Architecture** — Three Pillars, Three Triads, Five Worlds
 10. **The Abyss** — Da'at, the Paroket, the High Priestess at the veil
-11. **The Return** — Tikkun Olam, gathering sparks, why you're here
+11. **The Return** — Tikkun Olam, gathering sparks
 12. **Walking the Paths** — the 22 paths, Hebrew letters, pathworking as practice
 
-Each lesson has: teaching prose, connections to prior lessons, concrete practice exercises, and open reflection questions.
+Each lesson pairs teaching prose with connections to prior lessons, practice exercises, and reflection questions.
 
 ### pathworking
 
 ```bash
 sefirot pathwork                 # show the pathworking method
-sefirot pathwork 13              # walk the High Priestess's path (Kether → Tiphareth)
-sefirot pathwork 26              # walk the Devil's path (Tiphareth → Hod)
-sefirot pathwork 32              # walk the World's path (Yesod → Malkuth)
+sefirot pathwork 13              # walk the High Priestess's path (Kether ↔ Tiphareth)
+sefirot pathwork 26              # walk the Devil's path (Tiphareth ↔ Hod)
+sefirot pathwork 32              # walk the World's path (Yesod ↔ Malkuth)
 ```
 
 ### correspondences
@@ -139,17 +144,9 @@ sefirot correspondences geburah  # full 777-style table for a sephirah
 sefirot correspondences 13       # full table for a path
 ```
 
-### interactive TUI
-
-```bash
-sefirot walk                     # launch the interactive Tree explorer
-```
-
-Navigate sephiroth with arrow keys, select with Enter, toggle lessons with `l`, start pathworking with `p`, overlay natal data with `n`.
-
 ## rendering templates
 
-The base tree art is hand-formatted and should be treated as source art, not as disposable generated output.
+The base tree art is hand-formatted and treated as source art, not disposable generated output.
 
 | Template | Purpose |
 |----------|---------|
@@ -159,23 +156,23 @@ The base tree art is hand-formatted and should be treated as source art, not as 
 | `ref/treeoflife-letters.txt` | editable Hebrew-letter overlay |
 | `src/sephiroth/ref/*.txt` | packaged mirror used after install |
 
-`tools/export_tree_renders.py` can regenerate the card/letter overlay starting points and mirror refs into the package:
+`tools/export_tree_renders.py` regenerates the card/letter overlay starting points and mirrors refs into the package:
 
 ```bash
 PYTHONPATH=src python tools/export_tree_renders.py --force
 ```
 
-Manual cleanup should happen in `ref/` first. The package mirror can then be refreshed with the exporter before building.
+Manual cleanup happens in `ref/` first; the package mirror is refreshed with the exporter before building.
 
 ## the data layer
 
-All teaching content lives in JSON files under `src/sephiroth/data/`:
+All teaching content lives in JSON under `src/sephiroth/data/`:
 
 | File | Contents | Size |
 |------|----------|------|
 | `kabbalah.json` | Ein Sof, Tzimtzum, Shevirah, Tikkun, Five Worlds | 9KB |
 | `pillars.json` | Three Pillars, Triads, Lightning Flash, Da'at | 10KB |
-| `lessons.json` | 12-lesson curriculum with ~11K words of teaching prose | 72KB |
+| `lessons.json` | 12-lesson curriculum, ~11K words of teaching prose | 72KB |
 | `correspondences.json` | Liber 777 correspondences for all sephiroth and paths | 44KB |
 | `letters.json` | 22 Hebrew letter teachings (Sefer Yetzirah) | 57KB |
 | `pathworking.json` | 22 guided visualization prompts | 16KB |
@@ -183,20 +180,11 @@ All teaching content lives in JSON files under `src/sephiroth/data/`:
 | `paths.json` | 22 path definitions | 5KB |
 | `tarot_mapping.json` | Tarot card cross-references | 6KB |
 
-**Total: ~223KB of structured Kabbalistic teaching data.**
-
-Deep dive cross-references point to `~/readings/teach/` (shared with the augury/tarot cron system). Natal data reads from `~/.hermes/astrolog/` profiles.
-
-## how it connects to the atlas
-
-sephiroth belongs in the atlas under the **teach** layer — it's a structured knowledge system for a specific mystical tradition, with cross-references to the divination system (augury) and the astrological system (astrolog). It's not a reading tool — it's a *learning* tool. It should sit alongside the tarot deep dives and the astrological profile data as one of the three pillars of the esoteric knowledge base.
-
-The Tree of Life is also a natural indexing structure for the atlas itself — the ten sephiroth map to ten aspects of reality, and the twenty-two paths map to the connections between them. A future iteration could use the Tree as a navigational metaphor for the entire atlas.
+Deep-dive cross-references point to `~/readings/teach/`, shared with the augury/tarot cron system. Natal data reads from local astrology profile files.
 
 ## roadmap
 
 ### near-term cleanup
-- Remove generated artifacts from version control (`.DS_Store`, `__pycache__`, `.egg-info`)
 - Add snapshot tests for tree render width/height and overlay drift
 - Fix path graph duplicates and align `paths.json`, `tarot_mapping.json`, render templates, and the build spec
 - Add tolerant lookup aliases (`high-priestess`, `hp`, roman numerals, card numbers, Hebrew letters)
@@ -210,16 +198,16 @@ The Tree of Life is also a natural indexing structure for the atlas itself — t
 - Better lesson/correspondence/pathworking layouts inside `sefirot walk`
 
 ### v0.6 — Natal as teaching
-- Load arbitrary profiles from `~/.hermes/astrolog/`
-- Compute or import natal placements instead of relying only on precomputed maps data
+- Load arbitrary profiles from local astrology data
+- Compute or import natal placements instead of relying only on precomputed profile data
 - Weave natal activations into curriculum lessons
 - Show activated, sleeping, repeated, and transiting paths in CLI and TUI
 
-### v0.7 — Export + atlas integration
+### v0.7 — Export + integration
 - SVG export with labels, colors, overlays, and natal highlights
-- Markdown/JSON export for notes and atlas ingestion
+- Markdown/JSON export for notes and external ingestion
 - Optional PNG export from SVG
-- mapsOS/current-state overlay hooks
+- Local current-state overlay hooks
 
 ### desirable features
 - Bookmark sephiroth, paths, lessons, and correspondence tables
@@ -241,9 +229,7 @@ The Tree of Life is also a natural indexing structure for the atlas itself — t
 
 ## naming
 
-`sephiroth` — the plural of sephirah. The tool IS the ten emanations. You walk them.
-
-`sefirot` — the transliterated Hebrew plural. Same tool, different mouthfeel.
+`sephiroth` is the plural of sephirah. `sefirot` is the transliterated Hebrew plural. Same tool either way.
 
 ## license
 
