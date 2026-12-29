@@ -2,7 +2,7 @@
 
 This document is the handoff artifact for the Mysticism Wiki. It is written so that any model or agent can take over the work cold, with no memory of any prior conversation. If this document and the code disagree, the code is right and this document is stale; fix the document.
 
-Last updated: 2026-12-28. State at handoff: 340 encyclopedia articles, build and all 65 tests passing, `sefirot wiki --check` reports nothing broken.
+Last updated: 2026-12-29. State at handoff: 340 encyclopedia articles, build and all 75 tests passing, `sefirot wiki --check` reports nothing broken, and the skeleton audit (new; §7) reports 31 of 340 articles carrying every required section — red on purpose, it is the phase-2 work list.
 
 ---
 
@@ -26,8 +26,9 @@ Everything in this guide is about the encyclopedia unless it says otherwise. The
 ```sh
 cd ~/dev/sephiroth
 .venv/bin/sefirot wiki --check     # dead links, unknown sources, slug collisions, orphan pages
+.venv/bin/python -m sephiroth.encyclopedia.audit --summary   # how far each class is from its skeleton
 .venv/bin/sefirot wiki --build     # rebuild both sites, print output paths
-.venv/bin/python -m pytest -q      # 65 tests, ~20 s
+.venv/bin/python -m pytest -q      # 75 tests, ~15 s
 ```
 
 `sefirot` and `sephiroth` are the same entry point (`sephiroth.cli:main`, declared in `pyproject.toml`). If the venv is missing or stale: `uv sync` then use `uv run sefirot ...`. There is no global install; always use `.venv/bin/` or `uv run`.
@@ -49,6 +50,8 @@ The check command exits 1 if anything is broken. Run it before and after every e
 │   └── encyclopedia/
 │       ├── __init__.py       # THE builder: Article dataclass, table-driven article generators,
 │       │                     #   link resolver, page templates, build()
+│       ├── skeletons.py      # the skeleton spec and the linter that audits every article against it
+│       ├── audit.py          # runs the linter on its own: python -m sephiroth.encyclopedia.audit
 │       ├── articles/*.md     # 157 hand-written articles (one file per article)
 │       ├── extras/*.md       # extra body text merged onto table-generated articles
 │       ├── tables/*.tsv      # facts that repeat (see §7)
@@ -154,6 +157,80 @@ To extend: add or edit rows, keep the column order, keep tabs literal (no spaces
 
 `extras/*.md` merges additional body text onto a table-generated article: filename = the generated article's title, same front matter minus title, body is appended. Currently used for `The High Priestess (tarot card)`.
 
+### Skeletons: what each class of article has to carry
+
+Added 2026-12-29 (PRD v3, phase 1). `tables/skeletons.tsv` is the whole spec and
+`encyclopedia/skeletons.py` is the linter that reads it. One row per section:
+
+```
+class <TAB> section <TAB> kind <TAB> need <TAB> min_words <TAB> needs <TAB> note
+```
+
+- `class` — `major`, `pip`, `court`, `sign`, `planet`, `aspect`, `hexagram`,
+  `letter`, `sefirah`, `people`, `lesson`, `practice`, `concept`. The builder
+  gives every article its class by itself (`skeletons.classify`, fed by `TABLES`
+  in `__init__.py`): the majors table; suit and number (pips 1–10, courts
+  Page–Knight–Queen–King); the hexagram, letter, sign and planet tables; the ten
+  sefirot names; an `Aspect` title in the Astrology category; the `People`
+  category; any `Learning ...` category (so a third course is a lesson class the
+  day it exists); and `Practice and application`. Everything else is a
+  `concept`. Nothing is hand-tagged, so a new article is classified the moment
+  it exists.
+- `kind` — `lead` (the text before the first `## `), `section` (a `## ` heading
+  of that name), `see` (the article's `see:` list), `references` (the `[^key]`
+  footnotes in the body).
+- `need` — `required` or `optional`. Required is what "done" means. Which is
+  which is a judgement call, not a measurement: a section other pages lean on is
+  required, one nothing leans on stays optional. Kit owns this column.
+- `min_words` — the least a lead or section row may say. `see` and `references`
+  rows leave it 0 and use `entries:`/`cites:` instead.
+- `needs` — content tests, comma separated: `link` (names another article, by
+  hand or automatically), `table` (`{| |}`), `cards` (`<<cards: ...>>`),
+  `blocks:N` (N paragraph blocks), `entries:N` (N `see:` entries), `cites:N`
+  (N different footnotes).
+- `note` — what the section has to carry, for whoever writes it.
+
+Read it with:
+
+```sh
+.venv/bin/python -m sephiroth.encyclopedia.audit                  # per class and per article
+.venv/bin/python -m sephiroth.encyclopedia.audit --summary        # class totals only
+.venv/bin/python -m sephiroth.encyclopedia.audit --class major    # one class
+.venv/bin/python -m sephiroth.encyclopedia.audit --json           # numbers for anything else
+.venv/bin/python -m sephiroth.encyclopedia.audit --strict         # exit 1 while anything required is missing
+```
+
+In the library: `Encyclopedia.class_of(title)`, `.skeleton_findings()` (one line
+per article that falls short of a required section) and `.skeleton_report()`.
+Only required sections are reported per article; the per-class table counts the
+optional ones too, so `Life` on a People page shows up as a number without
+making the page "not done".
+
+**It is red on purpose.** On 2026-12-29 the audit says 31 of 340 articles carry
+every required section, and no major, pip, court, letter, sign, planet, aspect,
+lesson or hexagram does: the skeletons name the sections PRD v3 asks for
+(Iconography, Upright, Reversed, Mythic thread, In spreads for the trumps;
+Judgment, Image, Lines, Pairs and inversions, In divination for the hexagrams)
+and the pages still carry Description / Interpretation / Correspondences. The
+audit is the work list for phases 2 to 5 and the number that says how far along
+they are. Do not make it green by weakening the spec.
+
+#### Wiring the audit into `sefirot wiki --check`
+
+Not done yet, deliberately: that command lives in `src/sephiroth/cli.py`, which
+is part of the uncommitted v0.5 working tree (§10), so the audit is run through
+`python -m` instead. When `cli.py` is free, in the `--check` branch of
+`wiki_command`, after `bad += e.problems()`:
+
+```python
+audit = e.skeleton_findings()
+click.echo("\n".join(audit) or f"skeletons: every article carries its required sections.")
+```
+
+Printed, not added to `bad`: the exit code has to stay 0 so
+`tools/publish_wiki.sh` — which refuses to publish a tree whose `--check` is
+not clean — can still deploy one finished section while later ones are red.
+
 ## 8. Voice and provenance rules
 
 Kit is particular. The encyclopedia voice, established across all 340 articles:
@@ -180,9 +257,16 @@ Kit is particular. The encyclopedia voice, established across all 340 articles:
 - `ref/treeoflife.txt` and the `treeoflife-*.txt` overlays — canonical hand-formatted tree art (BUILD_PLAN marks the base immutable).
 - Generated output under `~/.local/share/sephiroth/` — rebuilt by `sefirot wiki --build`, never edited.
 - `src/sephiroth/data/*.json` (sephiroth, paths, letters, lessons, correspondences, ...) — these feed the TUI, the drill, and the table generators' PATHS/SEPHIROTH data. Changing them changes the TUI and the generated articles' correspondences at once. The working tree currently has uncommitted modifications to several of these plus `cli.py`, `README.md`, `pyproject.toml`, `natal_teaching.py` that predate the wiki work (they belong to the v0.5 TUI/natal work). Do not revert them, do not commit them without asking, and do not assume they are yours.
+- `src/sephiroth/cli.py` — the `sefirot wiki` command lives here and is part of that same uncommitted pile: `b3e7fc1` committed the encyclopedia but not the command that drives it (the `drill` command was added to the file in the same uncommitted change). So the skeleton audit is run with `python -m sephiroth.encyclopedia.audit` (§7) rather than through `--check`; wiring it into `--check` means editing a file that belongs to the v0.5 stream, which is kit's call, not an agent's.
 - The test suite's hard numbers: 22 majors, 64 hexagrams, 14 per suit, 22 letters, 78-card deck.json, sefirah spelling totals (Kether 620, Chokhmah 73, Binah 67, Chesed 72, Geburah 216, Tiphareth 1081, Netzach 148, Hod 15, Yesod 80, Malkuth 496). These are invariants, tested. If a change legitimately breaks one, the test is the place to argue with, and kit should know.
 
 ## 11. Gap list (audit of 2026-12-28, prioritized)
+
+The skeleton audit (§7) is now the live version of this list: it measures every
+article against its class skeleton, per article and per class, and it is what
+"done" means from here. What follows is the 2026-12-28 audit, kept for the
+reasoning and for the things a skeleton cannot see (categories, sources,
+verification).
 
 Audit method: `Encyclopedia()` introspection — plain-body length, inbound-link counts, citation coverage, see-list coverage, category census. All numbers below are measured, not guessed.
 
@@ -205,7 +289,7 @@ Audit method: `Encyclopedia()` introspection — plain-body length, inbound-link
 ## 12. Continuity principles
 
 - This document is the "if this model dies, the work survives" artifact. When you finish a session that changes how the wiki works (new directive, new table, new course, new rule), update this file in the same session. A stale handoff is worse than none.
-- Verify before reporting done: `--check` clean, `pytest` green, `--build` succeeds, and spot-check one new page's rendered HTML under `~/.local/share/sephiroth/wiki/wiki/`. "It should work" is not done.
+- Verify before reporting done: `--check` clean, `pytest` green, `--build` succeeds, the skeleton audit run for the class you worked on (`python -m sephiroth.encyclopedia.audit --class <class>`), and spot-check one new page's rendered HTML under `~/.local/share/sephiroth/wiki/wiki/`. "It should work" is not done.
 - Quality over quantity, but kit wants genuine fleshing-out, not stub-swarm. One deep article beats three thin ones; the gap list above is ordered by that principle.
 - The wiki's honesty features in the prose are load-bearing: the visible hedges and the provenance tags. Never remove them to make prose sound more confident. (The footer's cited-from-memory warning was removed at kit's decision, 2026-12-29.)
 - When a source disagrees with another source, say both and say who decided each. The disagreement is usually the interesting part.
@@ -220,3 +304,23 @@ Uncommitted changes made by the wiki session (local only; nothing committed, not
 - Code: `encyclopedia/__init__.py` (`TOO_COMMON` += "Numbers"; `kabbalah_lessons` + "Learn Kabbalah" index section; `main_topics` += Numbers, Hermetic Qabalah; `_spread` supports `five`), `static/style.css` (`.five` cross layout), `static/wiki.js` (Five-card cross in the practice widget), `tables/sources.tsv` (added `burkert`).
 - Cross-links added to existing articles' `see:` lists (17 files, listed in §11 item 3).
 - Pre-existing uncommitted changes NOT from this session (v0.5 TUI/natal work): `README.md`, `pyproject.toml`, `src/sephiroth/cli.py`, `src/sephiroth/data/*.json`, `src/sephiroth/natal_teaching.py`. Leave them; do not revert; do not commit without asking.
+
+### The 2026-12-29 session (PRD v3 phase 1: the skeleton mechanism)
+
+Committed on `teach` — only these files; the v0.5 pile above is untouched and
+still uncommitted:
+
+- `encyclopedia/tables/skeletons.tsv` — new: the skeleton spec, 13 classes, 81 section rows.
+- `encyclopedia/skeletons.py` — new: reads the spec, `classify()` for class assignment, `audit()`, `counts()`, `report()`, `as_json()`, `main()`.
+- `encyclopedia/audit.py` — new: `python -m sephiroth.encyclopedia.audit`.
+- `encyclopedia/__init__.py` — `TABLES`, `self.classes`, `class_of()`, `skeleton_findings()`, `skeleton_report()`. `problems()` is unchanged, so `--check` and the publish gate behave exactly as before.
+- `tests/test_skeletons.py` — new, 9 tests; the suite is 75 and green.
+- this guide.
+
+The build output is byte-identical before and after (`diff -rq` on
+`~/.local/share/sephiroth/wiki`), so nothing on the site changed. Nothing was
+deployed; `tools/publish_wiki.sh` was not run.
+
+Open, and for kit: the audit is not wired into `sefirot wiki --check` yet (§7),
+because that command lives in the frozen `cli.py`; and the `practice` class has
+no articles and a provisional skeleton.

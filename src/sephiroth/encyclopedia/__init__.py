@@ -3,6 +3,8 @@
 Where things live:
   articles/*.md    one file per written article
   tables/*.tsv     facts that repeat (78 cards, 22 letters, 64 hexagrams ...)
+  tables/skeletons.tsv   what each class of article has to carry, and the
+                   linter that says how far each one is from it (skeletons.py)
   images/          the 1909 Rider-Waite-Smith cards, public domain
   static/          the look, the search box, the offline copy
 
@@ -28,6 +30,7 @@ from pathlib import Path
 
 from ..tree import PATHS, SEPHIROTH
 from ..wiki import RANKS, RULER, SIGN_STARTS, SIGNS, SITE_DIR, SLOWEST_FIRST, TITLES, decan
+from . import skeletons
 
 HERE = Path(__file__).parent
 NAME = "Mysticism Wiki"
@@ -106,6 +109,20 @@ def minor_title(suit: str, rank: int) -> str:
 def star_title(star: str) -> str:       # a sign, planet or element, as PATHS names it
     star = star.split("/")[0]
     return f"{star} (classical element)" if star in ("Fire", "Water", "Air", "Earth") else f"{star} (astrology)"
+
+
+# What the builder already knows, so the skeleton linter can give every article
+# its class without anybody hand-tagging 340 files.
+TABLES = skeletons.Tables(
+    majors=frozenset(card_title(r["title"]) for r in MAJORS),
+    pips=frozenset(minor_title(r["suit"], int(r["rank"])) for r in MINORS if int(r["rank"]) <= 10),
+    courts=frozenset(minor_title(r["suit"], int(r["rank"])) for r in MINORS if int(r["rank"]) > 10),
+    hexagrams=frozenset(f"Hexagram {r['number']}" for r in HEXAGRAMS),
+    letters=frozenset(letter_title(r["title"]) for r in LETTERS),
+    sefirot=frozenset(s.name for s in SEPHIROTH),
+    signs=frozenset(star_title(r["title"]) for r in SIGN_ROWS),
+    planets=frozenset(star_title(r["title"]) for r in PLANET_ROWS),
+)
 
 
 def decan_dates(sign: int, third: int) -> str:
@@ -379,6 +396,8 @@ class Encyclopedia:
             a.also += more.also
             a.see += more.see
             a.wikipedia = a.wikipedia or more.wikipedia
+        # Every article's class, from the tables and the categories. No hand-tagging.
+        self.classes: dict[str, str] = {a.title: skeletons.classify(a.title, a.category, TABLES) for a in self.articles.values()}
         self._add_lists()
         self.sources = {r["key"]: r["citation"] for r in table("sources")}
         self.terms: dict[str, str] = {}
@@ -413,6 +432,18 @@ class Encyclopedia:
             if not self.links_to[a.title]:
                 bad.append(f"{a.title}: nothing links here")
         return bad + [f"same file name: {', '.join(t)}" for t in files.values() if len(t) > 1]
+
+    def class_of(self, title: str) -> str:
+        """Which class of article this is, worked out by the builder, not written down."""
+        return self.classes[title]
+
+    def skeleton_findings(self) -> list:
+        """Every article that falls short of its class skeleton, one line each."""
+        return skeletons.audit(self.articles.values(), self.classes, self.mention)
+
+    def skeleton_report(self, per_article: bool = True, cls: str = "") -> str:
+        """The skeleton audit as text: missing and underweight sections, per article and per class."""
+        return skeletons.report(self.articles.values(), self.classes, self.mention, per_article, cls)
 
     def _add_lists(self) -> None:
         A = self.articles

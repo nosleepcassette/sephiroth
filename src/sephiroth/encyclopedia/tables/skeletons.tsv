@@ -1,0 +1,82 @@
+class	section	kind	need	min_words	needs	note
+major	Lead	lead	required	40		Number, Hebrew letter, astrological attribution, archetype
+major	Iconography	section	required	60		What is in the picture (Pamela Colman Smith, 1909)
+major	Upright	section	required	60	link	What the card means the right way up
+major	Reversed	section	required	60	link	What the card means reversed
+major	Mythic thread	section	required	60		The story or figure the card comes from
+major	In spreads	section	required	60	link	How the card reads in a position
+major	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+major	References	references	required	0	cites:1	Real books from tables/sources.tsv, cited on first use
+pip	Lead	lead	required	50		The suit's element and world crossed with the number's sefirah
+pip	Upright	section	required	50	link	What the card means the right way up
+pip	Reversed	section	required	50	link	What the card means reversed
+pip	In spreads	section	required	50	link	How the card reads in a position
+pip	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+pip	References	references	required	0	cites:1	Real books from tables/sources.tsv
+court	Lead	lead	required	40		The figure, and the rank it stands for
+court	The figure	section	required	60		Who is on the card, in the Rider-Waite picture
+court	Suit temperament	section	required	40	link	How the suit's element tempers this rank
+court	Upright	section	required	50	link	What the card means the right way up
+court	Reversed	section	required	50	link	What the card means reversed
+court	Court dynamics	section	required	60	link	This rank against the other three
+court	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+court	References	references	required	0	cites:1	Real books from tables/sources.tsv
+sign	Lead	lead	required	40		Which sign, which element, which modality
+sign	Astrology	section	required	80	link	Dates, ruler, exaltation, what it is associated with
+sign	Correspondences	section	required	20	table	Trump, letter and decan cards in the Golden Dawn system
+sign	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+sign	References	references	required	0	cites:1	Real books from tables/sources.tsv
+planet	Lead	lead	required	40		What the planet is in astrology
+planet	Astrology	section	required	80	link	What it rules, where it is exalted, temperament, period
+planet	Correspondences	section	required	20	table	Sefirah, trump, letter and decan cards
+planet	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+planet	References	references	required	0	cites:1	Real books from tables/sources.tsv
+aspect	Lead	lead	required	40		The angle, and whether it is favourable or difficult
+aspect	Angle	section	required	30		The exact degrees, and the orb allowed
+aspect	Motion	section	required	30		Applying and separating
+aspect	Quality	section	required	30		Harmonious or hard, and who decided that
+aspect	In the chart	section	required	60	link	What the aspect does between two planets
+aspect	Famous pairings	section	required	40		Pairs of planets where this aspect is well known
+aspect	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+aspect	References	references	required	0	cites:1	Real books from tables/sources.tsv
+hexagram	Lead	lead	required	25		Number, both names, and the trigram pair
+hexagram	Judgment	section	required	60	link	The Judgment text, in a public-domain translation
+hexagram	Image	section	required	60		The Image text, in the same translation
+hexagram	Lines	section	required	0	blocks:6	All six line texts, each as its own block
+hexagram	Pairs and inversions	section	required	40	link	The paired hexagram, and how one turns into the other
+hexagram	In divination	section	required	60	link	How it reads as an answer
+hexagram	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+hexagram	References	references	required	0	cites:1	Real books from tables/sources.tsv
+letter	Lead	lead	required	40		The letter, its sound, its place in the alphabet
+letter	Letter	section	required	40		Sound, final form, what the name means
+letter	Mysticism	section	required	80	link	Value in Gematria, its class in the Sefer Yetzirah, its tarot and astrology
+letter	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+letter	References	references	required	0	cites:1	Real books from tables/sources.tsv
+sefirah	Lead	lead	required	40		Its number, its name, and what it is
+sefirah	Spelling	section	required	10	table	The name letter by letter, with the total
+sefirah	In Kabbalah	section	required	60	link	What the sources say it is and does
+sefirah	Associations	section	required	20		What it is associated with
+sefirah	Tarot	section	required	15	cards	The four cards of its number, in the Golden Dawn system
+sefirah	Correspondences	section	required	15	table	Astrology, and the paths that touch it
+sefirah	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+sefirah	References	references	required	0	cites:1	Real books from tables/sources.tsv
+people	Lead	lead	required	60		Who they were, dates, and what they actually did
+people	Life	section	optional	60		Their life, where it is known
+people	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+people	References	references	optional	0	cites:1	Often cited by others; the page itself may have nothing to cite
+lesson	Lead	lead	required	30		What the lesson is, and who decided it
+lesson	Objective	section	required	30		What the reader can do after it
+lesson	The lesson	section	required	150	link	The teaching itself
+lesson	Reinforcement links	section	required	40	link	The other pages this leans on, each with its clause
+lesson	Practice pointer	section	required	30		Something to do before the next lesson
+lesson	Next lesson	section	required	15	link	Where to go next, named
+lesson	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+lesson	References	references	optional	0	cites:1	Real books from tables/sources.tsv
+practice	Lead	lead	required	40		What the practice is for
+practice	The practice	section	required	60	link	How to actually do it, step by step
+practice	Common problems	section	optional	40		Where people get stuck
+practice	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+practice	References	references	optional	0	cites:1	Real books from tables/sources.tsv
+concept	Lead	lead	required	40		What the subject is, in the first sentence
+concept	See also	see	required	0	entries:3	Related articles, each link carrying its clause
+concept	References	references	optional	0	cites:1	Real books from tables/sources.tsv
