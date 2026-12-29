@@ -170,9 +170,9 @@ Kit is particular. The encyclopedia voice, established across all 340 articles:
 ## 9. Privacy rules (hard)
 
 - `~/.config/azimuth/` is PRIVATE (talks, kit.md, az.md, yard.md, and anything else under it). Do not read it, copy from it, reference it, or include anything from it in wiki content, tests, or this guide. The wiki is public-domain mysticism plus original writing, full stop.
-- `~/atlas/readings/teach/` contains kit's personal tarot study material (deep-dives, personal-dives, progress.json). It is a separate personal system. Do not copy its personal content into the wiki; the wiki's tarot course stands on its own. (The BUILD_SPEC.md mentions it as a historical tie-in; that tie-in is not active.)
+- `~/atlas/readings/teach/` holds kit's tarot study material — TWO documents per card: `*-deep-dive.md` (78 files, GENERIC — kit approved these as wiki source material on 2026-12-29: pull from them freely and go deep; they are the card pages' content backbone) and `*-personal-dive.md` (PRIVATE — never copy, quote, or reference these; they are the personal system, not wiki material). `progress.json` and anything else in that folder: treat as private unless kit says otherwise.
 - No secrets, credentials, tokens, or personal data in any wiki file, test, table, or doc. Do not commit or print them.
-- Do not `git push`, deploy, or publish. Do not modify `~/dev/cassette-today`, any launchd job, cron, or automation runtime. Local commits are allowed only if kit asks; as of this handoff nothing has been committed or pushed.
+- ~~Do not `git push`, deploy, or publish.~~ STRUCK by kit, 2026-12-29: deploying is allowed and expected — incrementally, per completed section, with kit reviewing each push (see the PRD's deploy cadence). The wiki stream is committed (branch `teach`, b3e7fc1, on origin) and the site is deployed at wiki.cassette.help. STILL IN FORCE: do not modify `~/dev/cassette-today`, any launchd job, cron, or automation runtime, and do not push or touch anything outside this wiki project without kit's word.
 
 ## 10. What NOT to touch
 
